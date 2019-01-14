@@ -5,7 +5,7 @@
 | brace-style | PR | Jenna | |
 | compat/compat | | | |
 | eqeqeq | PR | Jenna | |
-| indent | | | |
+| indent | | | Should wait for a relatively clean repo before starting |
 | no-console | Dev | Greg | |
 | no-empty | Dev | Greg | |
 | no-nested-ternary | | | |
