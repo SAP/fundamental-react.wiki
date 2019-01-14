@@ -12,7 +12,7 @@
 | no-shadow | Dev | Greg | |
 | no-sparse-arrays | | | |
 | no-undefined | | | |
-| no-unused-vars | | | |
+| no-unused-vars | | | Should wait for prop spreading unit test PR to be merged |
 | radix | Dev | Greg | |
 | react/jsx-sort-props | | | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
