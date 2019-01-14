@@ -23,7 +23,7 @@
 | valid-jsdoc | | |
 | valid-typeof | | |
 
-> Status values are <blank>, **In Progress**, **PR** and **DONE**.
+> Status values are `<blank>`, **In Progress**, **PR** and **DONE**.
 
 ## Accessibility Rules
 
@@ -40,4 +40,4 @@
 | jsx-a11y/no-static-element-interactions | | |
 | jsx-a11y/role-supports-aria-props | | |
 
-> Status values are <blank>, **In Progress**, **PR** and **DONE**.
+> Status values are `<blank>`, **In Progress**, **PR** and **DONE**.
