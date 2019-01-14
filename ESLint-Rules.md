@@ -29,7 +29,7 @@
 
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
-| jsx-a11y/anchor-has-content | | | |
+| jsx-a11y/anchor-has-content | | | Refactor Pagination component (convert anchors to buttons) |
 | jsx-a11y/anchor-is-valid | | | |
 | jsx-a11y/aria-role | | | |
 | jsx-a11y/click-events-have-key-events | | | |
