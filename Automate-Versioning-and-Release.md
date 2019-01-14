@@ -1,4 +1,9 @@
 # Getting Started
+
+## Convert develop to master branch
+1. delete master branch
+1. rename develop to master 
+
 ## Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
 * GH_TOKEN (from fundamental-bot - https://github.com/settings/tokens) 
@@ -54,7 +59,7 @@ notifications:
     on_success: change
 ```
 
-## ci-scripts/pulbish.sh
+## ci-scripts/publish.sh
 ```
 #! /bin/bash
 
