@@ -21,7 +21,7 @@
 | sort-imports | | | Should wait for prop spreading unit test PR to be merged |
 | use-isnan | | | Should wait for eqeqeq eslint PR to be merged |
 | valid-jsdoc | | | |
-| valid-typeof | | | |
+| valid-typeof | | | Should wait for eqeqeq eslint PR to be merged |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
