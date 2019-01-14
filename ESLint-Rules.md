@@ -19,9 +19,9 @@
 | react/prop-types | | | |
 | react/react-in-jsx-scope | Dev | Greg | |
 | sort-imports | Dev | Jeffrey | Should wait for prop spreading unit test PR to be merged |
-| use-isnan | | | Should wait for eqeqeq eslint PR to be merged |
+| use-isnan | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
 | valid-jsdoc | Dev | Greg | |
-| valid-typeof | | | Should wait for eqeqeq eslint PR to be merged |
+| valid-typeof | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
