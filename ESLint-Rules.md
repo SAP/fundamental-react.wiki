@@ -18,7 +18,7 @@
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
 | react/prop-types | | | |
 | react/react-in-jsx-scope | Dev | Greg | |
-| sort-imports | | | Should wait for prop spreading unit test PR to be merged |
+| sort-imports | Dev | Jeffrey | Should wait for prop spreading unit test PR to be merged |
 | use-isnan | | | Should wait for eqeqeq eslint PR to be merged |
 | valid-jsdoc | Dev | Greg | |
 | valid-typeof | | | Should wait for eqeqeq eslint PR to be merged |
