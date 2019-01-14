@@ -7,7 +7,7 @@
 | eqeqeq | PR | Jenna | |
 | indent | | | |
 | no-console | Dev | Greg | |
-| no-empty | | | |
+| no-empty | Dev | Greg | |
 | no-nested-ternary | | | |
 | no-shadow | Dev | Greg | |
 | no-sparse-arrays | Dev | Greg | |
