@@ -1,43 +1,43 @@
 ## Basic Rules
 
-| Rule | Status | Assignee |
-| ---- | ------ | -------- |
-| brace-style | PR | Jenna |
-| compat/compat | | |
-| eqeqeq | PR | Jenna |
-| indent | | |
-| no-console | Dev | Greg |
-| no-empty | | |
-| no-nested-ternary | | |
-| no-shadow | Dev | Greg |
-| no-sparse-arrays | | |
-| no-undefined | | |
-| no-unused-vars | | |
-| radix | Dev | Greg |
-| react/jsx-sort-props | | |
-| react/no-multi-comp | | |
-| react/prop-types | | |
-| react/react-in-jsx-scope | | |
-| sort-imports | | |
-| use-isnan | | |
-| valid-jsdoc | | |
-| valid-typeof | | |
+| Rule | Status | Assignee | Notes |
+| ---- | ------ | -------- | ----- |
+| brace-style | PR | Jenna | |
+| compat/compat | | | |
+| eqeqeq | PR | Jenna | |
+| indent | | | |
+| no-console | Dev | Greg | |
+| no-empty | | | |
+| no-nested-ternary | | | |
+| no-shadow | Dev | Greg | |
+| no-sparse-arrays | | | |
+| no-undefined | | | |
+| no-unused-vars | | | |
+| radix | Dev | Greg | |
+| react/jsx-sort-props | | | |
+| react/no-multi-comp | | | |
+| react/prop-types | | | |
+| react/react-in-jsx-scope | | | |
+| sort-imports | | | |
+| use-isnan | | | |
+| valid-jsdoc | | | |
+| valid-typeof | | | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
 ## Accessibility Rules
 
-| Rule | Status | Assignee |
-| ---- | ------ | -------- |
-| jsx-a11y/anchor-has-content | | |
-| jsx-a11y/anchor-is-valid | | |
-| jsx-a11y/aria-role | | |
-| jsx-a11y/click-events-have-key-events | | |
-| jsx-a11y/interactive-supports-focus | | |
-| jsx-a11y/no-noninteractive-element-interactions | | |
-| jsx-a11y/no-noninteractive-element-to-interactive-role | | |
-| jsx-a11y/no-onchange | | |
-| jsx-a11y/no-static-element-interactions | | |
-| jsx-a11y/role-supports-aria-props | | |
+| Rule | Status | Assignee | Notes |
+| ---- | ------ | -------- | ----- |
+| jsx-a11y/anchor-has-content | | | |
+| jsx-a11y/anchor-is-valid | | | |
+| jsx-a11y/aria-role | | | |
+| jsx-a11y/click-events-have-key-events | | | |
+| jsx-a11y/interactive-supports-focus | | | |
+| jsx-a11y/no-noninteractive-element-interactions | | | |
+| jsx-a11y/no-noninteractive-element-to-interactive-role | | | |
+| jsx-a11y/no-onchange | | | |
+| jsx-a11y/no-static-element-interactions | | | |
+| jsx-a11y/role-supports-aria-props | | | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
