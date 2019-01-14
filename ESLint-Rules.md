@@ -18,7 +18,7 @@
 | react/no-multi-comp | | | |
 | react/prop-types | | | |
 | react/react-in-jsx-scope | | | |
-| sort-imports | | | |
+| sort-imports | | | Should wait for prop spreading unit test PR to be merged |
 | use-isnan | | | |
 | valid-jsdoc | | | |
 | valid-typeof | | | |
