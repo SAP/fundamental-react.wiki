@@ -6,7 +6,7 @@
 | compat/compat | | |
 | eqeqeq | PR | Jenna |
 | indent | | |
-| no-console | | |
+| no-console | Dev | Greg |
 | no-empty | | |
 | no-nested-ternary | | |
 | no-shadow | Dev | Greg |
