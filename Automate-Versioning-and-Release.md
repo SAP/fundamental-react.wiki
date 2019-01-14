@@ -144,3 +144,11 @@ echo "//registry.npmjs.org/:_authToken=${AUTH_TOKEN}" >> ~/.npmrc
 "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci skip]\"",
 ```
 1. `npm i -D standard-version`
+
+# How to use
+## Deploying rc's
+
+rc's will be incremented and published to npm upon every merge to master. Title pr's with `feat`, `fix` or `chore`.
+
+## Publishing
+publish by running `npm run release`, this will bump the patch version.
