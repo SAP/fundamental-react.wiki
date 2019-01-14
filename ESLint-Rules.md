@@ -19,7 +19,7 @@
 | react/prop-types | | | |
 | react/react-in-jsx-scope | | | |
 | sort-imports | | | Should wait for prop spreading unit test PR to be merged |
-| use-isnan | | | |
+| use-isnan | | | Should wait for eqeqeq eslint PR to be merged |
 | valid-jsdoc | | | |
 | valid-typeof | | | |
 
