@@ -2,9 +2,9 @@
 
 | Rule | Status | Assignee |
 | ---- | ------ | -------- |
-| brace-style | | |
+| brace-style | PR | Jenna |
 | compat/compat | | |
-| eqeqeq | | |
+| eqeqeq | PR | Jenna |
 | indent | | |
 | no-console | | |
 | no-empty | | |
