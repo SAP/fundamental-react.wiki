@@ -10,7 +10,7 @@
 | no-empty | | | |
 | no-nested-ternary | | | |
 | no-shadow | Dev | Greg | |
-| no-sparse-arrays | | | |
+| no-sparse-arrays | Dev | Greg | |
 | no-undefined | | | |
 | no-unused-vars | | | Should wait for prop spreading unit test PR to be merged |
 | radix | Dev | Greg | |
