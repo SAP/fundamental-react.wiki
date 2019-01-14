@@ -18,5 +18,9 @@ Remember to escape special characters.
 
 ### Settings
 
+### Branch Protection Rules
+1. require pull request reviews before merging
+1. require status checks to pass - travis ci & CLA
+1. Restrict who can push to matching branches (add team here)
 
 # Code Changes
