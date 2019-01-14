@@ -2,9 +2,9 @@
 
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
-| brace-style | PR | Jenna | |
+| brace-style | DONE | Jenna | |
 | compat/compat | | | |
-| eqeqeq | PR | Jenna | |
+| eqeqeq | DONE | Jenna | |
 | indent | | | Should wait for a relatively clean repo before starting |
 | no-console | Dev | Greg | |
 | no-empty | Dev | Greg | |
