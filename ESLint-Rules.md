@@ -15,7 +15,7 @@
 | no-unused-vars | | | |
 | radix | Dev | Greg | |
 | react/jsx-sort-props | | | |
-| react/no-multi-comp | | | |
+| react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
 | react/prop-types | | | |
 | react/react-in-jsx-scope | | | |
 | sort-imports | | | Should wait for prop spreading unit test PR to be merged |
