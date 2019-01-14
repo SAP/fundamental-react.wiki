@@ -1,0 +1,40 @@
+## Basic Rules
+
+| Rule | Status | Assignee |
+| ---- | ------ | -------- |
+| brace-style | | |
+| compat/compat | | |
+| eqeqeq | | |
+| indent | | |
+| no-console | | |
+| no-empty | | |
+| no-nested-ternary | | |
+| no-shadow | | |
+| no-sparse-arrays | | |
+| no-undefined | | |
+| no-unused-vars | | |
+| radix | | |
+| react/jsx-sort-props | | |
+| react/no-multi-comp | | |
+| react/prop-types | | |
+| react/react-in-jsx-scope | | |
+| sort-imports | | |
+| use-isnan | | |
+| valid-jsdoc | | |
+| valid-typeof | | |
+
+
+## Accessibility Rules
+
+| Rule | Status | Assignee |
+| ---- | ------ | -------- |
+| jsx-a11y/anchor-has-content | | |
+| jsx-a11y/anchor-is-valid | | |
+| jsx-a11y/aria-role | | |
+| jsx-a11y/click-events-have-key-events | | |
+| jsx-a11y/interactive-supports-focus | | |
+| jsx-a11y/no-noninteractive-element-interactions | | |
+| jsx-a11y/no-noninteractive-element-to-interactive-role | | |
+| jsx-a11y/no-onchange | | |
+| jsx-a11y/no-static-element-interactions | | |
+| jsx-a11y/role-supports-aria-props | | |
