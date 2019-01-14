@@ -14,9 +14,9 @@
 | no-undefined | | | |
 | no-unused-vars | | | Should wait for prop spreading unit test PR to be merged |
 | radix | Dev | Greg | |
-| react/jsx-sort-props | | | |
+| react/jsx-sort-props | Dev | CJ | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
-| react/prop-types | | | |
+| react/prop-types | Dev | CJ | |
 | react/react-in-jsx-scope | Dev | Greg | |
 | sort-imports | Dev | Jeffrey | Should wait for prop spreading unit test PR to be merged |
 | use-isnan | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
