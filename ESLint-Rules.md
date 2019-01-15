@@ -5,7 +5,7 @@
 | brace-style | DONE | Jenna | |
 | compat/compat | | | |
 | eqeqeq | DONE | Jenna | |
-| indent | | | Should wait for a relatively clean repo before starting |
+| indent | | | Should wait for a relatively clean repo before starting. |
 | no-console | DONE | Greg | |
 | no-empty | PR | Greg | |
 | no-nested-ternary | PR | Greg | |
@@ -15,7 +15,7 @@
 | no-unused-vars | PR | Greg | |
 | radix | DONE | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
-| react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
+| react/no-multi-comp | | | Should wait for a relatively clean repo before starting.  This will be a large refactoring effort. |
 | react/prop-types | Dev | CJ | |
 | react/react-in-jsx-scope | DONE | Greg | |
 | sort-imports | Dev | Jeffrey | |
@@ -29,7 +29,7 @@
 
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
-| jsx-a11y/anchor-has-content | | | Refactor Pagination component (convert anchors to buttons) |
+| jsx-a11y/anchor-has-content | | | Refactor Pagination component (convert anchors to buttons). |
 | jsx-a11y/anchor-is-valid | | | |
 | jsx-a11y/aria-role | | | |
 | jsx-a11y/click-events-have-key-events | | | |
