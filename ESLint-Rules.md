@@ -11,7 +11,7 @@
 | no-nested-ternary | PR | Greg | |
 | no-shadow | PR | Greg | |
 | no-sparse-arrays | PR | Greg | |
-| no-undefined | | | |
+| no-undefined | PR | Greg | |
 | no-unused-vars | PR | Greg | |
 | radix | PR | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
