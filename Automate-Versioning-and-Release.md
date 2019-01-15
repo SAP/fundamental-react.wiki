@@ -58,6 +58,8 @@ notifications:
     on_failure: always
     on_success: change
 ```
+> **NOTE:** Change the first job/stage to whatever the repo specifically needs in way of linting and testing.
+
 
 ## ci-scripts/publish.sh
 ```
