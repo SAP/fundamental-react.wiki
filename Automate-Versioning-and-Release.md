@@ -152,7 +152,7 @@ echo "//registry.npmjs.org/:_authToken=${AUTH_TOKEN}" >> ~/.npmrc
 ```
 1. `npm i -D standard-version`
 
-# Use
+# Usage
 
 ### Current Version
 
