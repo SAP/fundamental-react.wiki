@@ -17,7 +17,7 @@
 | react/jsx-sort-props | Dev | CJ | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
 | react/prop-types | Dev | CJ | |
-| react/react-in-jsx-scope | PR | Greg | |
+| react/react-in-jsx-scope | DONE | Greg | |
 | sort-imports | Dev | Jeffrey | |
 | use-isnan | PR | Greg | |
 | valid-jsdoc | PR | Greg | |
