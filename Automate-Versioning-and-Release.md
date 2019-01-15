@@ -1,4 +1,4 @@
-# Getting Started
+# Setting up a new repo
 
 ## Convert develop to master branch
 1. delete master branch
@@ -114,11 +114,17 @@ hash_upstream=$(git rev-parse $git_branch@{upstream})
 
 set -o errexit
 
+githubEmail=`git config --get user.email`
+githubName=`git config --get user.name`
+
 git config --global user.email "fundamental@sap.com"
 git config --global user.name "fundamental-bot"
 
 npm run std-version:release
 git push --follow-tags origin
+
+git config --global user.email "$githubEmail"
+git config --global user.name "$githubName"
 
 ```
 
@@ -146,10 +152,13 @@ echo "//registry.npmjs.org/:_authToken=${AUTH_TOKEN}" >> ~/.npmrc
 ```
 1. `npm i -D standard-version`
 
-# How to use
+# Use
 ## Deploying rc's
 
 rc's will be incremented and published to npm upon every merge to master. Title pr's with `feat`, `fix` or `chore`.
 
-## Publishing
-publish by running `npm run release`, this will bump the patch version.
+## Releasing a minor version
+`npm run release` on your local machine
+
+## Releasing a major version
+
