@@ -6,21 +6,21 @@
 | compat/compat | | | |
 | eqeqeq | DONE | Jenna | |
 | indent | | | Should wait for a relatively clean repo before starting |
-| no-console | Dev | Greg | |
-| no-empty | Dev | Greg | |
-| no-nested-ternary | Dev | Greg | |
-| no-shadow | Dev | Greg | |
-| no-sparse-arrays | Dev | Greg | |
+| no-console | PR | Greg | |
+| no-empty | PR | Greg | |
+| no-nested-ternary | PR | Greg | |
+| no-shadow | PR | Greg | |
+| no-sparse-arrays | PR | Greg | |
 | no-undefined | | | |
 | no-unused-vars | | | Should wait for prop spreading unit test PR to be merged |
-| radix | Dev | Greg | |
+| radix | PR | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
 | react/prop-types | Dev | CJ | |
-| react/react-in-jsx-scope | Dev | Greg | |
+| react/react-in-jsx-scope | PR | Greg | |
 | sort-imports | Dev | Jeffrey | Should wait for prop spreading unit test PR to be merged |
 | use-isnan | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
-| valid-jsdoc | Dev | Greg | |
+| valid-jsdoc | PR | Greg | |
 | valid-typeof | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
