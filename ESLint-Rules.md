@@ -6,7 +6,7 @@
 | compat/compat | | | |
 | eqeqeq | DONE | Jenna | |
 | indent | | | Should wait for a relatively clean repo before starting |
-| no-console | PR | Greg | |
+| no-console | DONE | Greg | |
 | no-empty | PR | Greg | |
 | no-nested-ternary | PR | Greg | |
 | no-shadow | PR | Greg | |
