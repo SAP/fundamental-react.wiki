@@ -21,7 +21,7 @@
 | sort-imports | Dev | Jeffrey | |
 | use-isnan | DONE | Greg | |
 | valid-jsdoc | PR | Greg | |
-| valid-typeof | | | |
+| valid-typeof | Dev | Greg | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
