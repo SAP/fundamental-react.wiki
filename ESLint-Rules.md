@@ -9,7 +9,7 @@
 | no-console | DONE | Greg | |
 | no-empty | PR | Greg | |
 | no-nested-ternary | DONE | Greg | |
-| no-shadow | PR | Greg | |
+| no-shadow | DONE | Greg | |
 | no-sparse-arrays | DONE | Greg | |
 | no-undefined | PR | Greg | |
 | no-unused-vars | PR | Greg | |
