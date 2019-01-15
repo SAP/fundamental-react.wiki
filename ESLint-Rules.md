@@ -20,7 +20,7 @@
 | react/react-in-jsx-scope | DONE | Greg | |
 | sort-imports | Dev | Jeffrey | |
 | use-isnan | DONE | Greg | |
-| valid-jsdoc | PR | Greg | |
+| valid-jsdoc | PR | Greg | **Should discuss with full team.** |
 | valid-typeof | Dev | Greg | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
