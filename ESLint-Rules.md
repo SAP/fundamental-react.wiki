@@ -12,16 +12,16 @@
 | no-shadow | PR | Greg | |
 | no-sparse-arrays | PR | Greg | |
 | no-undefined | | | |
-| no-unused-vars | | | Should wait for prop spreading unit test PR to be merged |
+| no-unused-vars | | | |
 | radix | PR | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
 | react/prop-types | Dev | CJ | |
 | react/react-in-jsx-scope | PR | Greg | |
-| sort-imports | Dev | Jeffrey | Should wait for prop spreading unit test PR to be merged |
-| use-isnan | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
+| sort-imports | Dev | Jeffrey | |
+| use-isnan | | | |
 | valid-jsdoc | PR | Greg | |
-| valid-typeof | | | Should wait for eqeqeq eslint PR to be merged **MERGED** |
+| valid-typeof | | | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
