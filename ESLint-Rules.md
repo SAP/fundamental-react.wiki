@@ -10,7 +10,7 @@
 | no-empty | PR | Greg | |
 | no-nested-ternary | PR | Greg | |
 | no-shadow | PR | Greg | |
-| no-sparse-arrays | PR | Greg | |
+| no-sparse-arrays | DONE | Greg | |
 | no-undefined | PR | Greg | |
 | no-unused-vars | PR | Greg | |
 | radix | PR | Greg | |
