@@ -12,7 +12,7 @@
 | no-shadow | PR | Greg | |
 | no-sparse-arrays | PR | Greg | |
 | no-undefined | | | |
-| no-unused-vars | | | |
+| no-unused-vars | Dev | Greg | |
 | radix | PR | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting |
