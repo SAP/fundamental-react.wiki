@@ -153,13 +153,59 @@ echo "//registry.npmjs.org/:_authToken=${AUTH_TOKEN}" >> ~/.npmrc
 1. `npm i -D standard-version`
 
 # Use
-## Deploying rc's
 
-rc's will be incremented and published to npm upon every merge to master. Title pr's with `feat`, `fix` or `chore`.
+### Current Version
 
-## Releasing a minor version
-`npm run release` on your local machine
-must be run by member of fundamental-react team
+The current release is where most changes will occur.  This will include features, fixes, chores and breaking changes.  All merges to `master` will generate a release candidate (rc) version.  Breaking changes need to be handled in a specific way when merging the pull request.  See [Generate a Breaking Change Release](#generate-a-breaking-change-release-on-the-master-branch).  These "rc" versions will accumulate until a major release cycle when the non-rc version will be released.  See [Publishing Releases](#publishing-releases).
 
-## Releasing a major version
+
+## Generate a Breaking Change Release on the `master` Branch
+
+1. Create a branch from `master` locally
+1. Make necessary code changes
+1. Commit changes and push branch to GitHub
+1. Create a pull request
+1. Merge pull request and add `BREAKING CHANGE: Version <major-version-number>` in the description of the merge message.
+
+> **NOTE:** The key to the breaking change is `BREAKING CHANGE:` (colon included) in the description (not title) of the merge message.
+
+## Publishing Releases
+
+1. Checkout either the `master` or `archive-v#` branch locally that you wish to release from.
+1. Run the following command to start the release process.  This will run standard-version to update the version to a non-"rc" version, push the changes and the new tag and Travis will then kick off a build and publish the package when it's complete.
+   ```
+   npm run release
+   ```
+
+> **NOTE:** Publishing releases can only be done from `master` and `archive-v#` branches that currently have an "rc" version.
+
+
+## Creating an Archive Branch (Past Version)
+
+> **NOTE:** Only create archive branches once a new breaking change release has been created on `master`.
+
+### Create Branch
+1. On GitHub, look up the latest release from the previous major version and make a note of the tag associated with it.
+1. Checkout the tag locally
+   ```
+   git checkout <tag-name>
+   ```
+1. Create the archive branch
+   ```
+   git checkout -b archive-v<previous-major-version>        # Example: archive-v3
+   ```
+1. Make a small change to `README.md` (add blank line, remove extra blank line, etc.)
+1. Commit change and make sure to include `[ci skip]` in commit message
+1. Push branch
+   ```
+   git push --set-upstream origin <archive-branch>
+   ```
+
+### Protect Branch
+1. Go to the repository on GitHub
+1. Select **Settings** tab
+1. Select **Branches**
+1. Under **Branch protection rules**, select the new branch that was pushed (`archive-v#`)
+1. Select the appropriate options (use `master` branch as a template) and save the changes
+
 
