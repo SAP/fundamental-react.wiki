@@ -19,7 +19,7 @@
 | react/prop-types | Dev | CJ | |
 | react/react-in-jsx-scope | DONE | Greg | |
 | sort-imports | Dev | Jeffrey | |
-| use-isnan | PR | Greg | |
+| use-isnan | DONE | Greg | |
 | valid-jsdoc | PR | Greg | |
 | valid-typeof | | | |
 
