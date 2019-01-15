@@ -15,7 +15,7 @@
 | no-unused-vars | PR | Greg | |
 | radix | DONE | Greg | |
 | react/jsx-sort-props | Dev | CJ | |
-| react/no-multi-comp | | | Should wait for a relatively clean repo before starting.  This will be a large refactoring effort. |
+| react/no-multi-comp | | | Should wait for a relatively clean repo before starting.  This will be a large refactoring effort. **Should discuss with full team.** |
 | react/prop-types | Dev | CJ | |
 | react/react-in-jsx-scope | DONE | Greg | |
 | sort-imports | Dev | Jeffrey | |
