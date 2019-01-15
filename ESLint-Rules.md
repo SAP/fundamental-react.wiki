@@ -8,7 +8,7 @@
 | indent | | | Should wait for a relatively clean repo before starting. |
 | no-console | DONE | Greg | |
 | no-empty | PR | Greg | |
-| no-nested-ternary | PR | Greg | |
+| no-nested-ternary | DONE | Greg | |
 | no-shadow | PR | Greg | |
 | no-sparse-arrays | DONE | Greg | |
 | no-undefined | PR | Greg | |
