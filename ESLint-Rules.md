@@ -3,7 +3,7 @@
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
 | brace-style | DONE | Jenna | |
-| compat/compat |Dev | Jenna | |
+| compat/compat |PR | Jenna | |
 | eqeqeq | DONE | Jenna | |
 | indent | | | Should wait for a relatively clean repo before starting. |
 | no-console | DONE | Greg | |
