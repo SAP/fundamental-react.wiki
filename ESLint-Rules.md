@@ -32,7 +32,7 @@
 | jsx-a11y/anchor-has-content | | | Refactor Pagination component (convert anchors to buttons). |
 | jsx-a11y/anchor-is-valid | | | |
 | jsx-a11y/aria-role | | | |
-| jsx-a11y/click-events-have-key-events | | | |
+| jsx-a11y/click-events-have-key-events | | | 11 problems. Need to refactor to remove onClick from non-interactive elements (span, li, etc.) |
 | jsx-a11y/interactive-supports-focus | | | |
 | jsx-a11y/no-noninteractive-element-interactions | | | |
 | jsx-a11y/no-noninteractive-element-to-interactive-role | | | |
