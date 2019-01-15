@@ -159,6 +159,7 @@ rc's will be incremented and published to npm upon every merge to master. Title 
 
 ## Releasing a minor version
 `npm run release` on your local machine
+must be run by member of fundamental-react team
 
 ## Releasing a major version
 
