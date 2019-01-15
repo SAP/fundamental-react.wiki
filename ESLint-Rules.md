@@ -35,7 +35,7 @@
 | jsx-a11y/click-events-have-key-events | | | 11 problems. Need to refactor and remove onClick from non-interactive elements (`<span>`, `<li>`). |
 | jsx-a11y/interactive-supports-focus | | | 2 problems. Need to refactor `role="button"` and `onClick` off `<span>` elements. |
 | jsx-a11y/no-noninteractive-element-interactions | | | 4 problems. Need to refactor and remove onClick from non-interactive `<li>` elements. |
-| jsx-a11y/no-noninteractive-element-to-interactive-role | | | |
+| jsx-a11y/no-noninteractive-element-to-interactive-role | | | 4 problems. Need to fix roles and/or elements. |
 | jsx-a11y/no-onchange | | | |
 | jsx-a11y/no-static-element-interactions | | | |
 | jsx-a11y/role-supports-aria-props | | | |
