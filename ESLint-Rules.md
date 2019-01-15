@@ -7,7 +7,7 @@
 | eqeqeq | DONE | Jenna | |
 | indent | | | Should wait for a relatively clean repo before starting. |
 | no-console | DONE | Greg | |
-| no-empty | PR | Greg | |
+| no-empty | DONE | Greg | |
 | no-nested-ternary | DONE | Greg | |
 | no-shadow | DONE | Greg | |
 | no-sparse-arrays | DONE | Greg | |
