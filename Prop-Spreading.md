@@ -16,7 +16,7 @@
 | MegaMenu |  |  | | 
 | Menu |  |  | | 
 | Modal | PR | Chris | | 
-| Pagination | PR | Chris | | 
+| Pagination | DONE | Chris | | 
 | Panel |  |  | | 
 | SearchInput |  |  | | 
 | ShellBar |  |  | | 
