@@ -18,9 +18,9 @@
 | react/no-multi-comp | | | Should wait for a relatively clean repo before starting.  This will be a large refactoring effort. **Should discuss with full team.** |
 | react/prop-types | DONE | CJ | |
 | react/react-in-jsx-scope | DONE | Greg | |
-| sort-imports | Dev | Greg | |
+| sort-imports | PR | Greg | |
 | use-isnan | DONE | Greg | |
-| valid-jsdoc | PR | Greg | **Should discuss with full team.** |
+| valid-jsdoc | DONE | Greg | |
 | valid-typeof | DONE | Greg | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
