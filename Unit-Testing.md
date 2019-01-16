@@ -1,5 +1,3 @@
-# Unit Testing
-
 To help improve the stability of the Fundamental React components, unit testing and code coverage reports are created using [Jest](https://jestjs.io/) and [Enzyme](https://github.com/airbnb/enzyme)
 
 - [Set-up](#set-up)
