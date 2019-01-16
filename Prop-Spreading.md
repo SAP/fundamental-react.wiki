@@ -1,8 +1,8 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar | Dev | Jenna | | 
-| Alert |  |  | | 
+| ActionBar | PR | Jenna | | 
+| Alert | Dev | Jenna | | 
 | Breadcrumb |  |  | | 
 | Button |  |  | | 
 | Calendar |  |  | | 
