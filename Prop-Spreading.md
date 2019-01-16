@@ -15,7 +15,7 @@
 | Localization Editor |  |  | | 
 | MegaMenu |  |  | | 
 | Menu |  |  | | 
-| Modal |  |  | | 
+| Modal | PR | Chris | | 
 | Pagination | PR | Chris | | 
 | Panel |  |  | | 
 | SearchInput |  |  | | 
