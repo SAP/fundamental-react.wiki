@@ -2,8 +2,8 @@
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
 | ActionBar | PR | Jenna | | 
-| Alert | Dev | Jenna | | 
-| Breadcrumb |  |  | | 
+| Alert | PR | Jenna | | 
+| Breadcrumb | Dev | Jenna | | 
 | Button |  |  | | 
 | Calendar |  |  | | 
 | ComboBoxInput |  |  | | 
