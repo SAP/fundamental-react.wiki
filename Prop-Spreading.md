@@ -22,7 +22,7 @@
 | ShellBar |  |  | | 
 | Navigation |  |  | | 
 | Tile |  |  | | 
-| Time |  |  | | 
+| Time | Dev | CJ | | 
 | Toggle | PR | CJ | | 
 | Tree |  |  | | 
 
