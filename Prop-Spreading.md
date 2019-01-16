@@ -23,7 +23,7 @@
 | Navigation |  |  | | 
 | Tile |  |  | | 
 | Time |  |  | | 
-| Toggle |  |  | | 
+| Toggle | Dev | CJ | | 
 | Tree |  |  | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
