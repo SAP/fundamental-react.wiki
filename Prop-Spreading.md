@@ -22,7 +22,7 @@
 | ShellBar |  |  | | 
 | Navigation |  |  | | 
 | Tile | DONE | Chris | | 
-| Time | Dev | CJ | | 
+| Time | PR | CJ | | 
 | Toggle | PR | CJ | | 
 | Tree |  |  | | 
 
