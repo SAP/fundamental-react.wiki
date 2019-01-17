@@ -14,7 +14,7 @@
 | ListGroup |  |  | | 
 | Localization Editor |  |  | | 
 | MegaMenu |  |  | | 
-| Menu |  |  | | 
+| Menu | PR | Chris | | 
 | Modal | PR | Chris | | 
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
