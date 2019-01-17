@@ -10,7 +10,7 @@
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
 | Forms | PR | Greg | | 
-| InputGroup | Dev | Greg | | 
+| InputGroup | PR | Greg | | 
 | ListGroup |  |  | | 
 | LocalizationEditor |  |  | | 
 | MegaMenu |  |  | | 
