@@ -7,7 +7,7 @@
 | Button | PR | Jenna | | 
 | Calendar | Dev | Jenna  | | 
 | ComboBoxInput |  |  | | 
-| DatePicker |  |  | | 
+| DatePicker | PR | Chris | | 
 | Dropdown | PR | Chris | | 
 | Form |  |  | | 
 | InputGroup |  |  | | 
