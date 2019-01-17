@@ -20,7 +20,7 @@
 | Panel | DONE |  | | 
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
-| SideNavigation |  |  | | 
+| SideNavigation | Dev | CJ | | 
 | Tile | DONE | Chris | | 
 | Time | PR | CJ | | 
 | Toggle | PR | CJ | | 
