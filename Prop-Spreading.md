@@ -28,9 +28,13 @@
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
 | SideNavigation | Dev | CJ | | 
+| Table |  |  | |
+| Tabs |  |  | |
 | Tile | DONE | Chris | | 
 | Time | PR | CJ | | 
+| TimePicker |  |  | |
 | Toggle | PR | CJ | | 
+| Token |  |  | |
 | Tree |  |  | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
