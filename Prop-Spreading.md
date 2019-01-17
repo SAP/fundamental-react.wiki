@@ -11,12 +11,17 @@
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
 | Forms | PR | Greg | | 
+| Icon |  |  | |
+| Identifier |  |  | |
+| Image |  |  | |
+| InlineHelp |  |  | |
 | InputGroup |  |  | | 
 | ListGroup |  |  | | 
-| Localization Editor |  |  | | 
+| LocalizationEditor |  |  | | 
 | MegaMenu |  |  | | 
 | Menu | PR | Chris | | 
 | Modal | DONE | Chris | | 
+| MultiInput |  |  | |
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | Popover | Dev | Greg | |
