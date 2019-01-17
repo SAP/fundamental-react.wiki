@@ -21,7 +21,7 @@
 | SearchInput |  |  | | 
 | ShellBar |  |  | | 
 | Navigation |  |  | | 
-| Tile |  |  | | 
+| Tile | PR | Chris | | 
 | Time | Dev | CJ | | 
 | Toggle | PR | CJ | | 
 | Tree |  |  | | 
