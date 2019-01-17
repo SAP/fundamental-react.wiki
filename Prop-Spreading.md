@@ -7,21 +7,21 @@
 | Button | PR | Jenna | | 
 | Calendar | Dev | Jenna  | | 
 | ComboBoxInput |  |  | | 
-| DatePicker | PR | Chris | | 
-| Dropdown | PR | Chris | | 
+| DatePicker | DONE | Chris | | 
+| Dropdown | DONE | Chris | | 
 | Form |  |  | | 
 | InputGroup |  |  | | 
 | ListGroup |  |  | | 
 | Localization Editor |  |  | | 
 | MegaMenu |  |  | | 
 | Menu | PR | Chris | | 
-| Modal | PR | Chris | | 
+| Modal | DONE | Chris | | 
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | SearchInput |  |  | | 
 | ShellBar |  |  | | 
 | Navigation |  |  | | 
-| Tile | PR | Chris | | 
+| Tile | DONE | Chris | | 
 | Time | Dev | CJ | | 
 | Toggle | PR | CJ | | 
 | Tree |  |  | | 
