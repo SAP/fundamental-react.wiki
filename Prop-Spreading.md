@@ -19,7 +19,6 @@
 | MultiInput |  |  | |
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
-| Popover | Dev | Greg | |
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
 | SideNavigation | Dev | CJ | | 
