@@ -29,7 +29,6 @@
 | Time | PR | CJ | | 
 | TimePicker |  |  | |
 | Toggle | PR | CJ | | 
-| Token |  |  | |
 | Tree |  |  | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
