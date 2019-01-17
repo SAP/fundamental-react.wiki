@@ -18,6 +18,7 @@
 | Modal | DONE | Chris | | 
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
+| Popover |  |  | |
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
 | SideNavigation | Dev | CJ | | 
