@@ -17,7 +17,7 @@
 | Menu |  |  | | 
 | Modal | PR | Chris | | 
 | Pagination | DONE | Chris | | 
-| Panel |  |  | | 
+| Panel | DONE |  | | 
 | SearchInput |  |  | | 
 | ShellBar |  |  | | 
 | Navigation |  |  | | 
