@@ -18,7 +18,7 @@
 | Modal | DONE | Chris | | 
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
-| SearchInput | PR | Chris | | 
+| SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
 | SideNavigation |  |  | | 
 | Tile | DONE | Chris | | 
