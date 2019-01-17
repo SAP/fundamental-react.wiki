@@ -26,7 +26,7 @@
 | Tabs |  |  | |
 | Tile | DONE | Chris | | 
 | Time | DONE | CJ | | 
-| TimePicker |  |  | |
+| TimePicker | Dev | CJ | |
 | Toggle | DONE | CJ | | 
 | Tree |  |  | | 
 
