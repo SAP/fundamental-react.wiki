@@ -19,7 +19,7 @@
 | ListGroup |  |  | | 
 | LocalizationEditor |  |  | | 
 | MegaMenu |  |  | | 
-| Menu | PR | Chris | | 
+| Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
 | MultiInput |  |  | |
 | Pagination | DONE | Chris | | 
