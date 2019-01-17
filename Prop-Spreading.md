@@ -3,7 +3,6 @@
 | ---- | ------ | -------- | ----- | 
 | ActionBar | PR | Jenna | | 
 | Alert | PR | Jenna | | 
-| Badge |  |  | |
 | Breadcrumb | DONE | Jenna |  | 
 | Button | PR | Jenna | | 
 | Calendar | Dev | Jenna  | | 
