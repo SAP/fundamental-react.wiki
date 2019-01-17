@@ -10,10 +10,6 @@
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
 | Forms | PR | Greg | | 
-| Icon |  |  | |
-| Identifier |  |  | |
-| Image |  |  | |
-| InlineHelp |  |  | |
 | InputGroup |  |  | | 
 | ListGroup |  |  | | 
 | LocalizationEditor |  |  | | 
