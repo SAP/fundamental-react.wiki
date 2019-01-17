@@ -9,7 +9,7 @@
 | ComboBoxInput |  |  | | 
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
-| Form | Dev | Greg | | 
+| Form | PR | Greg | | 
 | InputGroup |  |  | | 
 | ListGroup |  |  | | 
 | Localization Editor |  |  | | 
