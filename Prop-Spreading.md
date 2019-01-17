@@ -8,7 +8,7 @@
 | Calendar | Dev | Jenna  | | 
 | ComboBoxInput |  |  | | 
 | DatePicker |  |  | | 
-| Dropdown |  |  | | 
+| Dropdown | PR | Chris | | 
 | Form |  |  | | 
 | InputGroup |  |  | | 
 | ListGroup |  |  | | 
