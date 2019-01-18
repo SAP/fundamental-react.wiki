@@ -6,13 +6,13 @@
 | Breadcrumb | DONE | Jenna |  | 
 | Button | DONE | Jenna | | 
 | Calendar | DONE | Jenna  | | 
-| ComboBoxInput | PR | Greg | | 
+| ComboBoxInput | DONE | Greg | | 
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
 | Forms | DONE | Greg | | 
 | InputGroup | DONE | Greg | | 
 | ListGroup | PR | Jenna | | 
-| LocalizationEditor | PR | Greg | | 
+| LocalizationEditor | DONE | Greg | | 
 | MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
