@@ -22,7 +22,7 @@
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | | 
 | SideNavigation | DONE | CJ | | 
-| Table |  |  | |
+| Table | Dev | Greg | |
 | Tabs |  |  | |
 | Tile | DONE | Chris | | 
 | Time | DONE | CJ | | 
