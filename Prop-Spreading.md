@@ -5,13 +5,13 @@
 | Alert | DONE | Jenna | | 
 | Breadcrumb | DONE | Jenna |  | 
 | Button | DONE | Jenna | | 
-| Calendar | Dev | Jenna  | | 
+| Calendar | PR | Jenna  | | 
 | ComboBoxInput | Dev | Greg | | 
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
 | Forms | DONE | Greg | | 
 | InputGroup | DONE | Greg | | 
-| ListGroup |  |  | | 
+| ListGroup | Dev | Jenna | | 
 | LocalizationEditor |  |  | | 
 | MegaMenu |  |  | | 
 | Menu | DONE | Chris | | 
