@@ -5,7 +5,7 @@
 | Alert | DONE | Jenna | | 
 | Breadcrumb | DONE | Jenna |  | 
 | Button | DONE | Jenna | | 
-| Calendar | PR | Jenna  | | 
+| Calendar | DONE | Jenna  | | 
 | ComboBoxInput | PR | Greg | | 
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
@@ -16,7 +16,7 @@
 | MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
-| MultiInput | Dev | Jenna | |
+| MultiInput | PR | Jenna | |
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | SearchInput | DONE | Chris | | 
