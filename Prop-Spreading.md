@@ -16,7 +16,7 @@
 | MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
-| MultiInput | PR | Jenna | |
+| MultiInput | DONE | Jenna | |
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | SearchInput | DONE | Chris | | 
