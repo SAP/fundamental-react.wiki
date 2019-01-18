@@ -13,10 +13,10 @@
 | InputGroup | DONE | Greg | | 
 | ListGroup | PR | Jenna | | 
 | LocalizationEditor | Dev | Greg | | 
-| MegaMenu | Dev | Jenna  | | 
+| MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
-| MultiInput |  |  | |
+| MultiInput | Dev | Jenna | |
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | SearchInput | DONE | Chris | | 
