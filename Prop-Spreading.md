@@ -23,7 +23,7 @@
 | ShellBar |  |  | | 
 | SideNavigation | DONE | CJ | | 
 | Table | PR | Greg | |
-| Tabs |  |  | |
+| Tabs | PR | Chris | |
 | Tile | DONE | Chris | | 
 | Time | DONE | CJ | | 
 | TimePicker | PR | CJ | |
