@@ -1,16 +1,16 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar | PR | Jenna | | 
-| Alert | PR | Jenna | | 
+| ActionBar | DONE | Jenna | | 
+| Alert | DONE | Jenna | | 
 | Breadcrumb | DONE | Jenna |  | 
-| Button | PR | Jenna | | 
+| Button | DONE | Jenna | | 
 | Calendar | Dev | Jenna  | | 
 | ComboBoxInput | Dev | Greg | | 
 | DatePicker | DONE | Chris | | 
 | Dropdown | DONE | Chris | | 
-| Forms | PR | Greg | | 
-| InputGroup | PR | Greg | | 
+| Forms | DONE | Greg | | 
+| InputGroup | DONE | Greg | | 
 | ListGroup |  |  | | 
 | LocalizationEditor |  |  | | 
 | MegaMenu |  |  | | 
