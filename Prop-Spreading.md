@@ -28,7 +28,7 @@
 | Time | DONE | CJ | | 
 | TimePicker | PR | CJ | |
 | Toggle | DONE | CJ | | 
-| Tree | Dev | Greg | | 
+| Tree | PR | Greg | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
