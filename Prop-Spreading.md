@@ -12,7 +12,7 @@
 | Forms | DONE | Greg | | 
 | InputGroup | DONE | Greg | | 
 | ListGroup | PR | Jenna | | 
-| LocalizationEditor | Dev | Greg | | 
+| LocalizationEditor | PR | Greg | | 
 | MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
 | Modal | DONE | Chris | | 
