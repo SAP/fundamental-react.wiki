@@ -20,7 +20,7 @@
 | Pagination | DONE | Chris | | 
 | Panel | DONE |  | | 
 | SearchInput | DONE | Chris | | 
-| ShellBar |  |  | Very complex component that is not easily unit tested and equally complicated for prop spreading.  Created []() to track this work. | 
+| ShellBar |  |  | Very complex component that is not easily unit tested and equally complicated for prop spreading.  Created [Issue #266](https://github.com/SAP/fundamental-react/issues/266) to track this work. | 
 | SideNavigation | DONE | CJ | | 
 | Table | PR | Greg | |
 | Tabs | PR | Chris | |
