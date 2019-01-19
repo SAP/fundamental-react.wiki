@@ -22,13 +22,13 @@
 | SearchInput | DONE | Chris | | 
 | ShellBar |  |  | Very complex component that is not easily unit tested and equally complicated for prop spreading.  Created [Issue #266](https://github.com/SAP/fundamental-react/issues/266) to track this work. | 
 | SideNavigation | DONE | CJ | | 
-| Table | PR | Greg | |
+| Table | DONE | Greg | |
 | Tabs | PR | Chris | |
 | Tile | DONE | Chris | | 
 | Time | DONE | CJ | | 
 | TimePicker | PR | CJ | |
 | Toggle | DONE | CJ | | 
-| Tree | PR | Greg | | 
+| Tree | DONE | Greg | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
