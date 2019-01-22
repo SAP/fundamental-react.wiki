@@ -23,7 +23,7 @@
 | ShellBar |  |  | Very complex component that is not easily unit tested and equally complicated for prop spreading.  Created [Issue #266](https://github.com/SAP/fundamental-react/issues/266) to track this work. | 
 | SideNavigation | DONE | CJ | | 
 | Table | DONE | Greg | |
-| Tabs | PR | Chris | |
+| Tabs | DONE | Chris | |
 | Tile | DONE | Chris | | 
 | Time | DONE | CJ | | 
 | TimePicker | PR | CJ | |
@@ -31,7 +31,3 @@
 | Tree | DONE | Greg | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
-
-
-** POST CLASSNAMES PR ** 
-We will need to go back and change the order of the original spreads so that consumers cannot override our props.
