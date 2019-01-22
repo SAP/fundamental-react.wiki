@@ -11,7 +11,7 @@
 | Dropdown | DONE | Chris | | 
 | Forms | DONE | Greg | | 
 | InputGroup | DONE | Greg | | 
-| ListGroup | PR | Jenna | | 
+| ListGroup | DONE | Jenna | | 
 | LocalizationEditor | DONE | Greg | | 
 | MegaMenu | PR | Jenna  | | 
 | Menu | DONE | Chris | | 
