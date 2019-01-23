@@ -3,7 +3,7 @@
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
 | jsx-a11y/anchor-has-content | | | 2 problems. Refactor Pagination component (convert anchors to buttons). |
-| jsx-a11y/anchor-is-valid | | | 17 problems. Mainly playground examples that use `href="#"` on anchors. |
+| jsx-a11y/anchor-is-valid | Dev | Jenna | 17 problems. Mainly playground examples that use `href="#"` on anchors. |
 | jsx-a11y/aria-role | | | 1 problem. Conditional role on `<span>`. |
 | jsx-a11y/click-events-have-key-events | | | 11 problems. Need to refactor and remove onClick from non-interactive elements (`<span>`, `<li>`). |
 | jsx-a11y/interactive-supports-focus | | | 2 problems. Need to refactor `role="button"` and `onClick` off `<span>` elements. |
