@@ -30,128 +30,25 @@ Remember to escape special characters.
 
 # Code Changes
 
-## .travis.yml
-
-```
-language: node_js
-node_js:
-- 8.9.0
-dist: trusty
-git:
-  depth: false
-script:
-  - npm run build
-jobs:
-  include:
-  - stage: "Fundamental-react: Test & Lint"
-    script: npm run lint && npm run test:coveralls
-  - stage: Deploy
-    if: branch = master AND type != pull_request
-    before_deploy:
-    - bash ./ci-scripts/setup_npm.sh
-    deploy:
-      - provider: script
-        script: bash ./ci-scripts/publish.sh $TRAVIS_BRANCH $TRAVIS_BUILD_NUMBER
-        skip_cleanup: true
-notifications:
-  email:
-    on_failure: always
-    on_success: change
-```
+## [.travis.yml](https://github.com/SAP/fundamental-react/blob/master/.travis.yml)
 > **NOTE:** Change the first job/stage to whatever the repo specifically needs in way of linting and testing.
 
 
-## ci-scripts/publish.sh
-```
-#! /bin/bash
+## [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
 
-# publish releases (already tagged by publish_release.sh)
-if [[ "$TRAVIS_COMMIT_MESSAGE" =~ chore\(release\):[[:space:]]version[[:space:]][0-9]+\.[0-9]+\.[0-9]+$.* ]]; 
-then
-    npm publish
-# bump and publish rc
-else
-    git config --global user.email "fundamental@sap.com"
-    git config --global user.name "fundamental-bot"
+## [ci-scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish_release.sh)
 
-    git checkout master
-    # update the package verion and commit to the git repository
-    npm run std-version -- --prerelease rc --no-verify
+## [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup_npm.sh)
 
-    # pushes changes to master
-    git push --verbose --follow-tags "https://$GH_TOKEN@github.com/$TRAVIS_REPO_SLUG" "$TRAVIS_BRANCH" > /dev/null 2>&1;
-
-    npm publish --tag prerelease
-fi
-
-```
-
-## ci-scripts/publish_release.sh
-
-```
-#! /bin/bash
-NOCOLOR='\033[0m'
-ERROR='\033[31m'
-
-git fetch
-
-# make sure we're on a releasable branch
-git_branch=$(git rev-parse --abbrev-ref HEAD)
-master=$(echo $git_branch | grep -cE "^master$")
-archive=$(echo $git_branch | grep -cE "^archive\-v\d+$")
-[[ "$master" = "0" && "$archive" = "0" ]] && echo -e "\n\t${ERROR}Sorry, this branch cannot be released.${NOCOLOR}\n\tReleases can only be published from 'master' and 'archive-v#' branches.\n\n" && exit 0
-
-# make sure the current branch is a release candidate
-rcVersion=$(grep '\"version\":' package.json | grep -c "\-rc.")
-[ "$rcVersion" = "0" ] && echo -e "\n\t${ERROR}Sorry, this branch is not a release candidate.${NOCOLOR}\n\tIn order to publish a release, the package must be an 'rc' version.\n\n" && exit 0
-
-# make sure the branch is clean
-git_status=$(git status --porcelain)
-[ -n "$git_status" ] && echo -e "\n\t${ERROR}Sorry, you have uncommitted changes.${NOCOLOR}\n\tIn order to publish a release, your working directory must be clean.\n\n" && exit 0
-
-# make sure the branch is up-to-date
-hash_head=$(git rev-parse HEAD)
-hash_upstream=$(git rev-parse $git_branch@{upstream})
-[ "$hash_head" != "$hash_upstream" ] && echo -e "\n\t${ERROR}Sorry, the branch is out of date.${NOCOLOR}\n\tIn order to publish a release, the branch must match the origin.\n\n" && exit 0
-
-set -o errexit
-
-githubEmail=`git config --get user.email`
-githubName=`git config --get user.name`
-
-git config --global user.email "fundamental@sap.com"
-git config --global user.name "fundamental-bot"
-
-npm run std-version:release
-git push --follow-tags origin
-
-git config --global user.email "$githubEmail"
-git config --global user.name "$githubName"
-
-```
-
-## ci-scripts/setup_npm.sh
-
-```
-#!/bin/bash
-
-set -o nounset
-set -o errexit
-
-echo "//registry.npmjs.org/:username=${NPM_USERNAME}" >> ~/.npmrc
-echo "//registry.npmjs.org/:email=${NPM_EMAIL}" >> ~/.npmrc
-echo "//registry.npmjs.org/:_password=${NPM_PASSWORD}" > ~/.npmrc
-echo "//registry.npmjs.org/:_authToken=${AUTH_TOKEN}" >> ~/.npmrc
-```
 
 ## package.json
 
 1. to scripts add:
-```
-"release": "./ci-scripts/publish_release.sh",
-"std-version:release": "standard-version -m \"chore(release): version %s\"",
-"std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci skip]\"",
-```
+    ```
+       "release": "./ci-scripts/publish_release.sh",
+        "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci 
+         skip]\"",
+     ```
 1. `npm i -D standard-version`
 
 # Usage
@@ -174,10 +71,12 @@ The current release is where most changes will occur.  This will include feature
 ## Publishing Releases
 
 1. Checkout either the `master` or `archive-v#` branch locally that you wish to release from.
-1. Run the following command to start the release process.  This will run standard-version to update the version to a non-"rc" version, push the changes and the new tag and Travis will then kick off a build and publish the package when it's complete.
+1. Run the following command to start the release process: 
    ```
    npm run release
    ```
+
+This will kick off Travis to run standard-version, updating the version to a non-"rc" version, push the changes and the new tag and publish the package to npm and github pages when it's complete.
 
 > **NOTE:** Publishing releases can only be done from `master` and `archive-v#` branches that currently have an "rc" version.
 
