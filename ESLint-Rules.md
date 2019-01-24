@@ -57,6 +57,12 @@ Refactor Month & Years list to have a nested `<a role="button">` tag with click 
 
 ## Icon
 * jsx-a11y/click-events-have-key-events
+* jsx-a11y/no-static-element-interactions
+
+options:
+1. add `role='button', `tabIndex=0`, add key press events
+1. change <span> to <button>
+
 
 ## Menu
 * jsx-a11y/click-events-have-key-events
