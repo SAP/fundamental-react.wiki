@@ -93,6 +93,7 @@ Refactor MultiInput createTags() function to use Token component instead of cust
 ## Popover
 * jsx-a11y/click-events-have-key-events
 
+Add keypress events to Popover `<div>`
 
 ## Pagination
 * jsx-a11y/role-supports-aria-props
@@ -112,9 +113,19 @@ Options:
 ## Shellbar
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/no-noninteractive-element-interactions
+* jsx-a11y/no-static-element-interactions
+* jsx-a11y/anchor-is-valid
+* jsx-a11y/no-static-element-interactions
 
-* Update productSwitcherList to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `  or for the `<a>` tag to become a `<button>`
+Options (Logo & LogoSAP):
+1. `<a>` tag to become a `<button>`
 
+Options (nav-back):
+1. `<span>` becomes `<button>`
+
+Options (productSwitcherList):
+1. Update to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
+1. `<a>` tag to become a `<button>`
 
 ## Token
 * jsx-a11y/click-events-have-key-events
