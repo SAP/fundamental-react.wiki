@@ -41,3 +41,79 @@
 | valid-typeof | DONE | Greg | |
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
+
+# Components with A11y Issues
+
+## Calendar
+* jsx-a11y/click-events-have-key-events
+* jsx-a11y/no-noninteractive-element-interactions
+* jsx-a11y/no-noninteractive-element-to-interactive-role
+
+Refactor Month & Years list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
+
+*** ASK JEFFREY
+* Why can't day cells have `role='gridcell'`, warning removed when changing to `role='cell'`: jsx-a11y/no-noninteractive-element-to-interactive-role
+
+
+## Icon
+* jsx-a11y/click-events-have-key-events
+
+## Menu
+* jsx-a11y/click-events-have-key-events
+
+## MultiInput
+* jsx-a11y/click-events-have-key-events
+* jsx-a11y/interactive-supports-focus
+
+### issue for fundamental: 
+
+Refactor Token <span> with role="button" to be <button> element:
+`<div class="fd-multi-input-tags">
+    <span class="fd-token" role="button">Apple</span>
+    <span class="fd-token" role="button">Berry</span>
+    <span class="fd-token" role="button">Banana</span>
+</div>`
+**** solved by to Token story
+
+### issue for fundamental-react: 
+Refactor MultiInput createTags() function to use Token component instead of custom copy of Token
+
+## Popover
+* jsx-a11y/click-events-have-key-events
+
+
+## Pagination
+* jsx-a11y/role-supports-aria-props
+
+aria-selected should not be used on an `<a>` tag or anything with `role='link'`
+Pagination needs to be changed to `<button>`
+
+
+
+## SearchInput
+* jsx-a11y/click-events-have-key-events
+* jsx-a11y/no-noninteractive-element-interactions
+
+Update filteredResult's list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation">`
+
+
+## Shellbar
+* jsx-a11y/click-events-have-key-events
+* jsx-a11y/no-noninteractive-element-interactions
+
+* Update productSwitcherList to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
+
+
+## Token
+* jsx-a11y/click-events-have-key-events
+* jsx-a11y/interactive-supports-focus
+
+Refactor Token `<span>` with role='button' to be `<button>` element:
+`<span class="fd-token" role="button">Bibendum</span>`
+
+## Tree
+* jsx-a11y/no-noninteractive-element-to-interactive-role
+
+** For Jeffrey:
+Why isn't `<li role='treeitem'>` valid? It is nested under a `<ul role='group'>` https://www.w3.org/TR/wai-aria-1.1/#treegrid
+Why isn't `<ul role='tree'>` valid? https://www.w3.org/TR/wai-aria-1.1/#tree
