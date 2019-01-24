@@ -101,7 +101,7 @@ Update filteredResult's list to have a nested `<a role="button">` tag with click
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/no-noninteractive-element-interactions
 
-* Update productSwitcherList to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
+* Update productSwitcherList to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `  or for the `<a>` tag to become a `<button>`
 
 
 ## Token
