@@ -69,6 +69,10 @@ options:
 ## Menu
 * jsx-a11y/click-events-have-key-events
 
+Options:
+1. add key press handlers
+1. change `<a>` tag to `<button>`
+
 ## MultiInput
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/interactive-supports-focus
