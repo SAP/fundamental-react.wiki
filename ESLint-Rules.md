@@ -129,6 +129,7 @@ Options (productSwitcherList):
 1. Update to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
 1. `<a>` tag to become a `<button>`
 
+
 ## Token
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/interactive-supports-focus
