@@ -1,9 +1,9 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar | Dev (Committed)| CJ | | 
-| Alert | Dev | CJ | | 
-| Breadcrumb | | |  | 
+| ActionBar | Committed | CJ | | 
+| Alert | Committed | CJ | | 
+| Breadcrumb | Dev | CJ |  | 
 | Button | | | | 
 | Calendar | |  | | 
 | ComboBoxInput | | | | 
