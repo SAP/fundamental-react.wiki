@@ -1,8 +1,8 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar | | | | 
-| Alert | | | | 
+| ActionBar | Dev (Committed)| CJ | | 
+| Alert | Dev | CJ | | 
 | Breadcrumb | | |  | 
 | Button | | | | 
 | Calendar | |  | | 
