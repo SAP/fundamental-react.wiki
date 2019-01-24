@@ -79,7 +79,7 @@ Options:
 
 ### issue for fundamental: 
 
-Refactor Token <span> with role="button" to be <button> element:
+Refactor Token <span> with role="button" to be `<button>` element:
 ```
 <div class="fd-multi-input-tags">
     <span class="fd-token" role="button">Apple</span>
