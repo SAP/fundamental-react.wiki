@@ -49,7 +49,9 @@
 * jsx-a11y/no-noninteractive-element-interactions
 * jsx-a11y/no-noninteractive-element-to-interactive-role
 
-Refactor Month & Years list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `  or for the `<a>` tag to become a `<button>`. If it becomes a `<button>` we will no longer need to add key press events. 
+Options:
+1. Refactor Month & Years list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `, add keypress event handling
+1. `<a>` tag to become a `<button>`. If it becomes a `<button>` we will no longer need to add key press events. 
 
 *** ASK JEFFREY
 * Why can't day cells have `role='gridcell'`, warning removed when changing to `role='cell'`: jsx-a11y/no-noninteractive-element-to-interactive-role
@@ -61,7 +63,7 @@ Refactor Month & Years list to have a nested `<a role="button">` tag with click 
 
 options:
 1. add `role='button', `tabIndex=0`, add key press events
-1. change <span> to <button>
+1. change `<span>` to `<button>`
 
 
 ## Menu
@@ -91,16 +93,16 @@ Refactor MultiInput createTags() function to use Token component instead of cust
 ## Pagination
 * jsx-a11y/role-supports-aria-props
 
-aria-selected should not be used on an `<a>` tag or anything with `role='link'`
-Pagination needs to be changed to `<button>`
-
-
+Options:
+1. aria-selected should not be used on an `<a>` tag or anything with `role='link'`, need key handling events
+1. Pagination needs to be changed to `<button>`
 
 ## SearchInput
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/no-noninteractive-element-interactions
 
-Update filteredResult's list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation">`
+Options:
+1. Update filteredResult's list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation">`, add key press events
 
 
 ## Shellbar
