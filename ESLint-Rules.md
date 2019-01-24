@@ -7,7 +7,7 @@
 | jsx-a11y/aria-role | PR | Jenna | 1 problem. Conditional role on `<span>`. |
 | jsx-a11y/click-events-have-key-events | Dev | Jenna | 11 problems. Need to refactor and remove onClick from non-interactive elements (`<span>`, `<li>`). |
 | jsx-a11y/interactive-supports-focus | | | 2 problems. Need to refactor `role="button"` and `onClick` off `<span>` elements. |
-| jsx-a11y/no-noninteractive-element-interactions | | | 4 problems. Need to refactor and remove onClick from non-interactive `<li>` elements. |
+| jsx-a11y/no-noninteractive-element-interactions | Dev | Jenna | 4 problems. Need to refactor and remove onClick from non-interactive `<li>` elements. |
 | jsx-a11y/no-noninteractive-element-to-interactive-role | | | 4 problems. Need to fix roles and/or elements. |
 | jsx-a11y/no-onchange | | | 3 problems. Check on use of `onChange` on `<select>` elements. |
 | jsx-a11y/no-static-element-interactions | | | 5 problems. Elements either need roles or onClick needs to be refactored to different elements. |
