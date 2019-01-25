@@ -49,12 +49,15 @@
 * jsx-a11y/no-noninteractive-element-interactions
 * jsx-a11y/no-noninteractive-element-to-interactive-role
 
-Options:
-1. Refactor Month & Years list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `, add keypress event handling
+Solution:
 1. `<a>` tag to become a `<button>`. If it becomes a `<button>` we will no longer need to add key press events. 
 
 *** ASK JEFFREY
 * Why can't day cells have `role='gridcell'`, warning removed when changing to `role='cell'`: jsx-a11y/no-noninteractive-element-to-interactive-role
+
+Gridcell is for a parent of role=‘grid’ where cell is for a parent of role=‘table. Row is shared between the two it looks like. Gridcell’s are focusable elements where cells are not. Think of it this way, excel like controls have grid cells. 
+
+solution: `role='cell'`
 
 
 ## Icon
@@ -65,13 +68,14 @@ options:
 1. add `role='button', `tabIndex=0`, add key press events
 1. change `<span>` to `<button>`
 
+Check if all icons are actionable. If not, we might need to render both spans and buttons.
 
-## Menu
+
+## Menu (fundamentals-react only)
 * jsx-a11y/click-events-have-key-events
 
-Options:
+Solution:
 1. add key press handlers
-1. change `<a>` tag to `<button>`
 
 ## MultiInput
 * jsx-a11y/click-events-have-key-events
@@ -92,7 +96,7 @@ Refactor Token `<span role='button'>` to be `<button>` element:
 ### issue for fundamental-react: 
 Refactor MultiInput createTags() function to use Token component instead of custom copy of Token
 
-## Popover
+## Popover (TBD)
 * jsx-a11y/click-events-have-key-events
 
 Add keypress events to Popover `<div>`
@@ -100,8 +104,7 @@ Add keypress events to Popover `<div>`
 ## Pagination
 * jsx-a11y/role-supports-aria-props
 
-Options:
-1. aria-selected should not be used on an `<a>` tag or anything with `role='link'`, need key handling events
+Solution:
 1. Pagination needs to be changed to `<button>`
 
 ## SearchInput
@@ -119,25 +122,24 @@ Options:
 * jsx-a11y/anchor-is-valid
 * jsx-a11y/no-static-element-interactions
 
-Options (Logo & LogoSAP):
+Solution (Logo & LogoSAP):
 1. `<a>` tag to become a `<button>`
 
-Options (nav-back):
+Solution (nav-back):
 1. `<span>` becomes `<button>`
 
-Options (productSwitcherList):
-1. Update to have a nested `<a role="button">` tag with click event inside of `<li role="presentation"> `
+Solution (productSwitcherList):
 1. `<a>` tag to become a `<button>`
 
 
-## Token
+## Token 
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/interactive-supports-focus
 
 Refactor Token `<span>` with role='button' to be `<button>` element:
 `<span class="fd-token" role="button">Bibendum</span>`
 
-## Tree
+## Tree (TBD)
 * jsx-a11y/no-noninteractive-element-to-interactive-role
 
 ** For Jeffrey:
