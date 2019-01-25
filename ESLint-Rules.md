@@ -67,7 +67,7 @@ refactor those same changes, add keyboard nav (https://www.w3.org/TR/wai-aria-pr
 ## Popover (TBD)
 * jsx-a11y/click-events-have-key-events
 
-Add keypress events to Popover `<div>`
+replace div className='fd-popover__control' with button
 
 
 ## SearchInput
