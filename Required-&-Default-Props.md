@@ -8,8 +8,8 @@
 | Calendar | Committed | CJ | | 
 | ComboBoxInput | Committed | CJ | | 
 | DatePicker | Committed | CJ | | 
-| Dropdown | Dev | CJ | | 
-| Forms | | | | 
+| Dropdown | Committed | CJ | | 
+| Forms | Dev | CJ | | 
 | InputGroup | | | | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
