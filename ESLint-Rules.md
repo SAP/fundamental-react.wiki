@@ -9,7 +9,7 @@
 | jsx-a11y/interactive-supports-focus | SEE NOTES |  | 2 problems. Need to refactor `role="button"` and `onClick` off `<span>` elements. |
 | jsx-a11y/no-noninteractive-element-interactions | SEE NOTES | | 4 problems. Need to refactor and remove onClick from non-interactive `<li>` elements. |
 | jsx-a11y/no-noninteractive-element-to-interactive-role | SEE NOTES |  | 4 problems. Need to fix roles and/or elements. |
-| jsx-a11y/no-onchange | PR | Jenna | 3 problems. Check on use of `onChange` on `<select>` elements. |
+| jsx-a11y/no-onchange | DONE | Jenna | 3 problems. Check on use of `onChange` on `<select>` elements. |
 | jsx-a11y/no-static-element-interactions | PR | Jenna | 5 problems. Elements either need roles or onClick needs to be refactored to different elements. |
 | jsx-a11y/role-supports-aria-props | SEE NOTES | | 1 problem. Fix role on anchor or refactor. |
 
