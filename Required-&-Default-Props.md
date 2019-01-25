@@ -7,8 +7,8 @@
 | Button | Committed | CJ | | 
 | Calendar | Committed | CJ | | 
 | ComboBoxInput | Committed | CJ | | 
-| DatePicker | Dev | CJ | | 
-| Dropdown | | | | 
+| DatePicker | Committed | CJ | | 
+| Dropdown | Dev | CJ | | 
 | Forms | | | | 
 | InputGroup | | | | 
 | ListGroup | | | | 
