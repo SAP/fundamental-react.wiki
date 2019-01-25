@@ -42,14 +42,13 @@
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
 
-# Components with A11y Issues
-
-## Calendar (CORUI-6151)
-## Icon (CORUI-6152)
-## MultiInput (CORUI-6154)
-## Pagination (CORUI-6155)
-## Shellbar (CORUI-6156)
-## Token (CORUI-6153)
+## Components with A11y Issues:
+* Calendar (CORUI-6151)
+* Icon (CORUI-6152)
+* MultiInput (CORUI-6154)
+* Pagination (CORUI-6155)
+* Shellbar (CORUI-6156)
+* Token (CORUI-6153)
 
 
 ## Menu
