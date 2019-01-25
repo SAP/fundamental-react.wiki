@@ -77,6 +77,9 @@ replace div className='fd-popover__control' with button
 Options:
 1. Update filteredResult's list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation">`, add key press events
 
+
+follow: https://www.w3.org/TR/wai-aria-practices-1.1/#combobox
+
 ## Tree (TBD)
 * jsx-a11y/no-noninteractive-element-to-interactive-role
 
