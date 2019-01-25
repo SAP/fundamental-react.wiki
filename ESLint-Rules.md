@@ -49,6 +49,7 @@
 * Pagination (CORUI-6155)
 * Shellbar (CORUI-6156)
 * Token (CORUI-6153)
+* Popover (CORUI-6157)
 
 
 ## Menu (Think about this more)
@@ -64,10 +65,6 @@ change roles:
 Fundamental-react:
 refactor those same changes, add keyboard nav (https://www.w3.org/TR/wai-aria-practices-1.1/#menu)
 
-## Popover (TBD)
-* jsx-a11y/click-events-have-key-events
-
-replace div className='fd-popover__control' with button
 
 
 ## SearchInput
@@ -79,12 +76,3 @@ Options:
 
 
 follow: https://www.w3.org/TR/wai-aria-practices-1.1/#combobox
-
-## Tree (TBD)
-* jsx-a11y/no-noninteractive-element-to-interactive-role
-
-** For Jeffrey:
-Why isn't `<li role='treeitem'>` valid? It is nested under a `<ul role='group'>` https://www.w3.org/TR/wai-aria-1.1/#treegrid
-Why isn't `<ul role='tree'>` valid? https://www.w3.org/TR/wai-aria-1.1/#tree
-
- --- override this, adheres to WAI spec 
