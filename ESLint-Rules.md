@@ -51,11 +51,18 @@
 * Token (CORUI-6153)
 
 
-## Menu
+## Menu (Think about this more)
 * jsx-a11y/click-events-have-key-events
 * jsx-a11y/no-static-element-interactions
 
-Review with Jeffrey a --> button
+Fundamentals:
+change roles: 
+<ul role='menu'>
+<li role='none'> 
+<a role='menuitem'>
+
+Fundamental-react:
+refactor those same changes, add keyboard nav (https://www.w3.org/TR/wai-aria-practices-1.1/#menu)
 
 ## Popover (TBD)
 * jsx-a11y/click-events-have-key-events
