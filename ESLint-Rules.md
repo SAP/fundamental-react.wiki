@@ -2,7 +2,7 @@
 
 | Rule | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- |
-| jsx-a11y/anchor-has-content | SEE NOTES | Dylan |   |
+| jsx-a11y/anchor-has-content | SEE NOTES | Dylan | Pagination  |
 | jsx-a11y/anchor-is-valid | SEE NOTES | | Shellbar |
 | jsx-a11y/aria-role | DONE |Jenna | |
 | jsx-a11y/click-events-have-key-events | SEE NOTES |  | Calendar, Token, MultiInput, Shellbar, Menu, Popover, SearchInput |
