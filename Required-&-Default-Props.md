@@ -9,8 +9,8 @@
 | ComboBoxInput | Committed | CJ | | 
 | DatePicker | Committed | CJ | | 
 | Dropdown | Committed | CJ | | 
-| Forms | Dev | CJ | | 
-| InputGroup | | | | 
+| Forms | Committed | CJ | | 
+| InputGroup | Dev | CJ | | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
 | MegaMenu | |  | | 
