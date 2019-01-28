@@ -22,8 +22,8 @@
 | SearchInput | Committed | CJ | | 
 | ShellBar | Committed | CJ | | 
 | SideNavigation | Committed | CJ | | 
-| Table | Dev | CJ | |
-| Tabs | | | |
+| Table | Committed | CJ | |
+| Tabs | Dev | CJ | |
 | Tile | | | | 
 | Time | | | | 
 | TimePicker | | | |
