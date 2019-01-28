@@ -11,8 +11,8 @@
 | Dropdown | Committed | CJ | | 
 | Forms | Committed | CJ | | 
 | InputGroup | Committed | CJ | | 
-| ListGroup | Dev | CJ | | 
-| LocalizationEditor | | | | 
+| ListGroup | Committed | CJ | | 
+| LocalizationEditor | Dev | CJ | | 
 | MegaMenu | |  | | 
 | Menu | | | | 
 | Modal | | | | 
