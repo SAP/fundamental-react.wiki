@@ -20,8 +20,8 @@
 | Pagination | Committed | CJ | | 
 | Panel | Committed | CJ | | 
 | SearchInput | Committed | CJ | | 
-| ShellBar |  |  | | 
-| SideNavigation | | | | 
+| ShellBar | Committed | CJ | | 
+| SideNavigation | Dev | CJ | | 
 | Table | | | |
 | Tabs | | | |
 | Tile | | | | 
