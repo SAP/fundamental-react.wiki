@@ -15,7 +15,7 @@
 | LocalizationEditor | Committed | CJ | | 
 | MegaMenu | |  | | 
 | Menu | Committed | CJ | | 
-| Modal | | | | 
+| Modal | Dev | CJ | | 
 | MultiInput | | | |
 | Pagination | | | | 
 | Panel | |  | | 
