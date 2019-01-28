@@ -16,8 +16,8 @@
 | MegaMenu | |  | | 
 | Menu | Committed | CJ | | 
 | Modal | Committed | CJ | | 
-| MultiInput | Dev | CJ | |
-| Pagination | | | | 
+| MultiInput | Committed | CJ | |
+| Pagination | Dev | CJ | | 
 | Panel | |  | | 
 | SearchInput | | | | 
 | ShellBar |  |  | | 
