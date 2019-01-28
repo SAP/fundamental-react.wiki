@@ -51,17 +51,4 @@
 * Token (CORUI-6153)
 * Popover (CORUI-6157)
 * SearchInput (CORUI-6158)
-
-
-## Menu (Think about this more)
-* jsx-a11y/click-events-have-key-events
-* jsx-a11y/no-static-element-interactions
-
-Fundamentals:
-change roles: 
-<ul role='menu'>
-<li role='none'> 
-<a role='menuitem'>
-
-Fundamental-react:
-refactor those same changes, add keyboard nav (https://www.w3.org/TR/wai-aria-practices-1.1/#menu)
+* Menu (CORUI-6159)
