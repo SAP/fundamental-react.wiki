@@ -13,8 +13,8 @@
 | InputGroup | Committed | CJ | | 
 | ListGroup | Committed | CJ | | 
 | LocalizationEditor | Committed | CJ | | 
-| MegaMenu | Dev | CJ | | 
-| Menu | | | | 
+| MegaMenu | |  | | 
+| Menu | Committed | CJ | | 
 | Modal | | | | 
 | MultiInput | | | |
 | Pagination | | | | 
