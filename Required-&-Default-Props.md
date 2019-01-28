@@ -10,8 +10,8 @@
 | DatePicker | Committed | CJ | | 
 | Dropdown | Committed | CJ | | 
 | Forms | Committed | CJ | | 
-| InputGroup | Dev | CJ | | 
-| ListGroup | | | | 
+| InputGroup | Committed | CJ | | 
+| ListGroup | Dev | CJ | | 
 | LocalizationEditor | | | | 
 | MegaMenu | |  | | 
 | Menu | | | | 
