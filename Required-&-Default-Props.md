@@ -21,8 +21,8 @@
 | Panel | Committed | CJ | | 
 | SearchInput | Committed | CJ | | 
 | ShellBar | Committed | CJ | | 
-| SideNavigation | Dev | CJ | | 
-| Table | | | |
+| SideNavigation | Committed | CJ | | 
+| Table | Dev | CJ | |
 | Tabs | | | |
 | Tile | | | | 
 | Time | | | | 
