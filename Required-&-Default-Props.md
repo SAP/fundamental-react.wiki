@@ -12,8 +12,8 @@
 | Forms | Committed | CJ | | 
 | InputGroup | Committed | CJ | | 
 | ListGroup | Committed | CJ | | 
-| LocalizationEditor | Dev | CJ | | 
-| MegaMenu | |  | | 
+| LocalizationEditor | Committed | CJ | | 
+| MegaMenu | Dev | CJ | | 
 | Menu | | | | 
 | Modal | | | | 
 | MultiInput | | | |
