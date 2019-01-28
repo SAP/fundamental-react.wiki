@@ -50,6 +50,7 @@
 * Shellbar (CORUI-6156)
 * Token (CORUI-6153)
 * Popover (CORUI-6157)
+* SearchInput (CORUI-6158)
 
 
 ## Menu (Think about this more)
@@ -64,15 +65,3 @@ change roles:
 
 Fundamental-react:
 refactor those same changes, add keyboard nav (https://www.w3.org/TR/wai-aria-practices-1.1/#menu)
-
-
-
-## SearchInput
-* jsx-a11y/click-events-have-key-events
-* jsx-a11y/no-noninteractive-element-interactions
-
-Options:
-1. Update filteredResult's list to have a nested `<a role="button">` tag with click event inside of `<li role="presentation">`, add key press events
-
-
-follow: https://www.w3.org/TR/wai-aria-practices-1.1/#combobox
