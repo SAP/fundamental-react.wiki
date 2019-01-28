@@ -17,8 +17,8 @@
 | Menu | Committed | CJ | | 
 | Modal | Committed | CJ | | 
 | MultiInput | Committed | CJ | |
-| Pagination | Dev | CJ | | 
-| Panel | |  | | 
+| Pagination | Committed | CJ | | 
+| Panel | Dev | CJ | | 
 | SearchInput | | | | 
 | ShellBar |  |  | | 
 | SideNavigation | | | | 
