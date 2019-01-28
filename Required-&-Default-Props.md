@@ -19,7 +19,7 @@
 | MultiInput | Committed | CJ | |
 | Pagination | Committed | CJ | | 
 | Panel | Committed | CJ | | 
-| SearchInput | Dev | CJ | | 
+| SearchInput | Committed | CJ | | 
 | ShellBar |  |  | | 
 | SideNavigation | | | | 
 | Table | | | |
