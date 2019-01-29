@@ -23,8 +23,8 @@
 | ShellBar | Committed | CJ | | 
 | SideNavigation | Committed | CJ | | 
 | Table | Committed | CJ | |
-| Tabs | Dev | CJ | |
-| Tile | | | | 
+| Tabs | Committed | CJ | |
+| Tile | Dev | CJ | | 
 | Time | | | | 
 | TimePicker | | | |
 | Toggle | | | | 
