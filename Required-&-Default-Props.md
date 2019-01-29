@@ -24,8 +24,8 @@
 | SideNavigation | Committed | CJ | | 
 | Table | Committed | CJ | |
 | Tabs | Committed | CJ | |
-| Tile | Dev | CJ | | 
-| Time | | | | 
+| Tile | Committed | CJ | | 
+| Time | Dev | CJ | | 
 | TimePicker | | | |
 | Toggle | | | | 
 | Tree | | | | 
