@@ -27,7 +27,7 @@
 | Tile | Committed | CJ | | 
 | Time | Committed | CJ | | 
 | TimePicker | Committed | CJ | |
-| Toggle | Dev | CJ | | 
-| Tree | | | | 
+| Toggle | Committed | CJ | | 
+| Tree | Dev | CJ | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
