@@ -25,8 +25,8 @@
 | Table | Committed | CJ | |
 | Tabs | Committed | CJ | |
 | Tile | Committed | CJ | | 
-| Time | Dev | CJ | | 
-| TimePicker | | | |
+| Time | Committed | CJ | | 
+| TimePicker | Dev | CJ | |
 | Toggle | | | | 
 | Tree | | | | 
 
