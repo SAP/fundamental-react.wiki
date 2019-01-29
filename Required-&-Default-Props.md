@@ -28,6 +28,6 @@
 | Time | Committed | CJ | | 
 | TimePicker | Committed | CJ | |
 | Toggle | Committed | CJ | | 
-| Tree | Dev | CJ | | 
+| Tree | Committed | CJ | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
