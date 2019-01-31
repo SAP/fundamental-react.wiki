@@ -58,7 +58,7 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
    "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci skip]\"",
    ```
 
-Install dev dependencies:
+## Install Dependencies
 ```
 npm i -D standard-version github-api yargs
 ```
