@@ -67,7 +67,7 @@ npm i -D standard-version github-api yargs
 
 ### Current Version
 
-The current release is where most changes will occur.  This will include features, fixes, chores and breaking changes.  All merges to `master` will generate a release candidate (rc) version.  Breaking changes need to be handled in a specific way when merging the pull request.  See [Generate a Breaking Change Release](#generate-a-breaking-change-release-on-the-master-branch).  These "rc" versions will accumulate until a major release cycle when the non-rc version will be released.  See [Publishing Releases](#publishing-releases).
+The current release (`master` branch) is where most changes will occur.  This will include features, fixes, chores and breaking changes.  All merges to `master` will generate a release candidate (rc) version.  These "rc" versions will accumulate until a release is published.  See [Publishing Releases](#publishing-releases).  Breaking changes need to be handled in a specific way when merging the pull request.  See [Generate a Breaking Change Release](#generate-a-breaking-change-release-on-the-master-branch).
 
 
 ### Generate a Breaking Change Release on the `master` Branch
