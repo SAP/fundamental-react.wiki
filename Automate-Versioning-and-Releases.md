@@ -35,7 +35,7 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 ### [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
 
-### [ci-scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish_release.sh)
+### [scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/scripts/publish_release.sh)
 
 ### [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup_npm.sh)
 
