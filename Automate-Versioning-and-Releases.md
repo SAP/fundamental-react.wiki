@@ -78,7 +78,7 @@ The current release (`master` branch) is where most changes will occur.  This wi
 1. Create a pull request
 1. Merge pull request and add `BREAKING CHANGE: Version <major-version-number>` in the description of the merge message.
 
-> **NOTE:** The key to the breaking change is `BREAKING CHANGE:` (colon included) in the description (not title) of the merge message.
+> **NOTE:** The key to the breaking change is `BREAKING CHANGE:` (colon included) in the description (not title) of the merge message.  The title will still contain the appropriate `fix:` or `feat:` prefix.
 
 ### Publishing Releases
 
