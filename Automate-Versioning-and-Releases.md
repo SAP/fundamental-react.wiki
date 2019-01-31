@@ -1,8 +1,8 @@
 # Setting up a new repo
 
 ## Convert develop to master branch
-1. delete master branch
-1. rename develop to master 
+1. Delete `master` branch
+1. Rename `develop` to `master`
 
 ## Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
