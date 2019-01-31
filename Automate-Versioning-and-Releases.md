@@ -40,8 +40,12 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 ### [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup_npm.sh)
 
+### [ci-scripts/create-release.js](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/create-release.js)
 
-### package.json
+### [ci-scripts/release-notes.js](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/release-notes.js)
+
+
+### [package.json](https://github.com/SAP/fundamental-react/blob/master/package.json)
 
 1. to scripts add:
     ```
