@@ -15,8 +15,8 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 > **NOTE:** Remember to escape special characters.
 
 ## Fundamental-bot
-* Log into fundamental-bot and sign CLA for the repo you will be pushing to.
-* Add fundamental-bot to your team.
+* Log into `fundamental-bot` and sign CLA for the repo you will be pushing to.
+* Add `fundamental-bot` to your team.
 
 ## Repository Settings
 **IMPORTANT**: Add fundamental-bot as an admin.
