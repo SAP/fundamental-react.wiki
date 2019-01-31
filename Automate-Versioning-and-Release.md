@@ -12,7 +12,7 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 * NPM_PASSWORD
 * NPM_USERNAME
 
-Remember to escape special characters.
+> **NOTE:** Remember to escape special characters.
 
 ## Fundamental-bot
 * Log into fundamental-bot and sign CLA for the repo you will be pushing to.
