@@ -24,8 +24,8 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 ### Settings
 
 ### Branch Protection Rules
-1. require pull request reviews before merging
-1. require status checks to pass - travis ci & CLA
+1. Require pull request reviews before merging
+1. Require status checks to pass - Travis CI & CLA
 1. Restrict who can push to matching branches (add team here)
 
 # Code Changes
