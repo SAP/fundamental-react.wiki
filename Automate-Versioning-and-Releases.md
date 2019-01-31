@@ -1,10 +1,10 @@
-# Setting up a new repo
+## Setting Up a New Repository
 
-## Convert develop to master branch
+### Convert develop to master branch
 1. Delete `master` branch
 1. Rename `develop` branch to `master`
 
-## Environmental Variables
+### Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
 * GH_TOKEN (from fundamental-bot - https://github.com/settings/tokens) 
 * AUTH_TOKEN (from npmjs.com)
@@ -14,34 +14,34 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 > **NOTE:** Remember to escape special characters.
 
-## Fundamental-bot
+### System/Automated User Setup
 * Log into `fundamental-bot` and sign CLA for the repo you will be pushing to.
 * Add `fundamental-bot` to your team.
 
-## Repository Settings
+### Repository Settings
 > **IMPORTANT:** Add `fundamental-bot` as an admin.
 
-### Settings
+#### Settings
 
-### Branch Protection Rules
+#### Branch Protection Rules
 1. Require pull request reviews before merging
 1. Require status checks to pass - Travis CI & CLA
 1. Restrict who can push to matching branches (add team here)
 
-# Code Changes
+## Code Changes
 
-## [.travis.yml](https://github.com/SAP/fundamental-react/blob/master/.travis.yml)
+### [.travis.yml](https://github.com/SAP/fundamental-react/blob/master/.travis.yml)
 > **NOTE:** Change the first job/stage to whatever the repo specifically needs in way of linting and testing.
 
 
-## [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
+### [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
 
-## [ci-scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish_release.sh)
+### [ci-scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish_release.sh)
 
-## [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup_npm.sh)
+### [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup_npm.sh)
 
 
-## package.json
+### package.json
 
 1. to scripts add:
     ```
@@ -51,14 +51,14 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
      ```
 1. `npm i -D standard-version`
 
-# Usage
+## Usage
 
 ### Current Version
 
 The current release is where most changes will occur.  This will include features, fixes, chores and breaking changes.  All merges to `master` will generate a release candidate (rc) version.  Breaking changes need to be handled in a specific way when merging the pull request.  See [Generate a Breaking Change Release](#generate-a-breaking-change-release-on-the-master-branch).  These "rc" versions will accumulate until a major release cycle when the non-rc version will be released.  See [Publishing Releases](#publishing-releases).
 
 
-## Generate a Breaking Change Release on the `master` Branch
+### Generate a Breaking Change Release on the `master` Branch
 
 1. Create a branch from `master` locally
 1. Make necessary code changes
@@ -68,7 +68,7 @@ The current release is where most changes will occur.  This will include feature
 
 > **NOTE:** The key to the breaking change is `BREAKING CHANGE:` (colon included) in the description (not title) of the merge message.
 
-## Publishing Releases
+### Publishing Releases
 
 1. Checkout either the `master` or `archive-v#` branch locally that you wish to release from.
 1. Run the following command to start the release process: 
@@ -81,11 +81,11 @@ This will kick off Travis to run standard-version, updating the version to a non
 > **NOTE:** Publishing releases can only be done from `master` and `archive-v#` branches that currently have an "rc" version.
 
 
-## Creating an Archive Branch (Past Version)
+### Creating an Archive Branch (Past Version)
 
 > **NOTE:** Only create archive branches once a new breaking change release has been created on `master`.
 
-### Create Branch
+#### Create Branch
 1. On GitHub, look up the latest release from the previous major version and make a note of the tag associated with it.
 1. Checkout the tag locally
    ```
@@ -102,11 +102,9 @@ This will kick off Travis to run standard-version, updating the version to a non
    git push --set-upstream origin <archive-branch>
    ```
 
-### Protect Branch
+#### Protect Branch
 1. Go to the repository on GitHub
 1. Select **Settings** tab
 1. Select **Branches**
 1. Under **Branch protection rules**, select the new branch that was pushed (`archive-v#`)
 1. Select the appropriate options (use `master` branch as a template) and save the changes
-
-
