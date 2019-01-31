@@ -19,7 +19,7 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 * Add `fundamental-bot` to your team.
 
 ## Repository Settings
-**IMPORTANT**: Add fundamental-bot as an admin.
+> **IMPORTANT:** Add `fundamental-bot` as an admin.
 
 ### Settings
 
