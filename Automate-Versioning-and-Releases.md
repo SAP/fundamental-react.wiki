@@ -2,7 +2,7 @@
 
 ## Convert develop to master branch
 1. Delete `master` branch
-1. Rename `develop` to `master`
+1. Rename `develop` branch to `master`
 
 ## Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
