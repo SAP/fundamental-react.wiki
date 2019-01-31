@@ -33,7 +33,6 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 ### [.travis.yml](https://github.com/SAP/fundamental-react/blob/master/.travis.yml)
 > **NOTE:** Change the first job/stage to whatever the repo specifically needs in way of linting and testing.
 
-
 ### [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
 
 ### [ci-scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish_release.sh)
@@ -44,16 +43,25 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 ### [ci-scripts/release-notes.js](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/release-notes.js)
 
-
 ### [package.json](https://github.com/SAP/fundamental-react/blob/master/package.json)
 
-1. to scripts add:
-    ```
-       "release": "./ci-scripts/publish_release.sh",
-        "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci 
-         skip]\"",
-     ```
-1. `npm i -D standard-version`
+1. Add:
+   ```
+   "bin": {
+       "create-release": "ci-scripts/create-release.js"
+   },
+   ```
+1. Add to `"scripts"`:
+   ```
+   "release": "./ci-scripts/publish_release.sh",
+   "release:create": "./ci-scripts/create-release.js",
+   "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci skip]\"",
+   ```
+
+Install dev dependencies:
+```
+npm i -D standard-version github-api yargs`
+```
 
 ## Usage
 
