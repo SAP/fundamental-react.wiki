@@ -1,8 +1,11 @@
 > **Notes** should be annotated with the following information:
 > * API Stability
+> * Callbacks
 > * Require Upstream Changes - a11y
 > * Require Upstream Changes - HTML
 > * Require Upstream Changes - CSS
+> * Unit test quality
+> * Convert to pattern?
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
