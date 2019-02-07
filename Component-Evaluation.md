@@ -9,8 +9,7 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar |  |  | A:
-B: |
+| ActionBar |  |  | A:\nB: |
 | Alert |  |  |  | 
 | Badge |  |  |  |
 | Breadcrumb |  |  |  | 
