@@ -1,3 +1,8 @@
+> **Notes** should be annotated with the following information:
+> * API Stability
+> * Require Upstream Changes - a11y
+> * Require Upstream Changes - HTML
+> * Require Upstream Changes - CSS
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
