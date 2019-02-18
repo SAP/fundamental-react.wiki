@@ -1,4 +1,4 @@
 | Topic | Status | Notes |
 |-------|--------|-------|
-| Fixed height calendars | _Pending_ | See https://github.com/SAP/fundamental-react/pull/396 for more info |
-| Making tabs buttons (instead of anchors) | _Pending_ |  |
+| Fixed height calendars | _Pending_ | See https://github.com/SAP/fundamental-react/pull/396 |
+| Making tabs buttons (instead of anchors) | _Pending_ | See [WAI Spec for Tabs](https://www.w3.org/TR/wai-aria-practices-1.1/examples/tabs/tabs-2/tabs.html#rps_label) |
