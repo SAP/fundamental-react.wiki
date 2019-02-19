@@ -5,6 +5,11 @@
 1. Rename `develop` branch to `master`
 1. setup branch protections for `master` and `gh-pages`
 
+#### Branch Protection Rules
+1. Require pull request reviews before merging
+1. Require status checks to pass - Travis CI & CLA
+1. Restrict who can push to matching branches (add team here)
+
 ### Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
 * GH_TOKEN (from fundamental-bot - https://github.com/settings/tokens) 
@@ -23,11 +28,6 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 > **IMPORTANT:** Add `fundamental-bot` as an admin.
 
 #### Settings
-
-#### Branch Protection Rules
-1. Require pull request reviews before merging
-1. Require status checks to pass - Travis CI & CLA
-1. Restrict who can push to matching branches (add team here)
 
 ## Code Changes
 
