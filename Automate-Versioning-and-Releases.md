@@ -57,7 +57,7 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 ## Install Dependencies
 ```
-npm i -D standard-version github-api yargs
+npm i -D standard-version github-assistant
 ```
 
 ## Usage
