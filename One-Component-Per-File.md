@@ -1,7 +1,7 @@
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar | Dev | CJ | | 
+| ActionBar | PR | CJ | | 
 | Alert | | | | 
 | Breadcrumb | | |  | 
 | Button | | | | 
