@@ -3,6 +3,7 @@
 ### Convert develop to master branch
 1. Delete `master` branch
 1. Rename `develop` branch to `master`
+1. setup branch protections for `master` and `gh-pages`
 
 ### Environmental Variables
 In https://travis-ci.org/SAP/your-repo/settings, add:
