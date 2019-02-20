@@ -2,32 +2,32 @@
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
 | ActionBar | PR | CJ | | 
-| Alert | Single Component | | Already Complete | 
-| Breadcrumb | Single Component | | Already Complete | 
+| Alert | Single Export | | Already Complete | 
+| Breadcrumb | Single Export | | Already Complete | 
 | Button | | | | 
-| Calendar | Single Component | | Already Complete | 
-| ComboBoxInput | Single Component | | Already Complete | 
-| DatePicker | Single Component | | Already Complete | 
-| Dropdown | Single Component | | Already Complete | 
+| Calendar | Single Export | | Already Complete | 
+| ComboBoxInput | Single Export | | Already Complete | 
+| DatePicker | Single Export | | Already Complete | 
+| Dropdown | Single Export | | Already Complete | 
 | Forms | | | | 
-| InputGroup | Single Component | | Already Complete | 
+| InputGroup | Single Export | | Already Complete | 
 | ListGroup | | | | 
-| LocalizationEditor | Single Component | | Already Complete | 
+| LocalizationEditor | Single Export | | Already Complete | 
 | MegaMenu | |  | | 
 | Menu | | | | 
-| Modal | Single Component | | Already Complete | 
-| MultiInput | Single Component | | Already Complete | 
-| Pagination | Single Component | | Already Complete | 
+| Modal | Single Export | | Already Complete | 
+| MultiInput | Single Export | | Already Complete | 
+| Pagination | Single Export | | Already Complete | 
 | Panel | |  | | 
-| SearchInput | Single Component | | Already Complete | 
-| ShellBar | Single Component | | Already Complete | 
+| SearchInput | Single Export | | Already Complete | 
+| ShellBar | Single Export | | Already Complete | 
 | SideNavigation | | | | 
-| Table | Single Component | | Already Complete | 
+| Table | Single Export | | Already Complete | 
 | Tabs | | | |
 | Tile | | | | 
 | Time | | | | 
 | TimePicker | | | |
-| Toggle | Single Component | | Already Complete | 
+| Toggle | Single Export | | Already Complete | 
 | Tree | | | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
