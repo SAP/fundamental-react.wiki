@@ -4,6 +4,7 @@
 | ActionBar | PR | CJ | | 
 | Alert | Single Export | | Already Complete | 
 | Breadcrumb | Single Export | | Already Complete | 
+| Badge |  | |  | 
 | Button | | | | 
 | Calendar | Single Export | | Already Complete | 
 | ComboBoxInput | Single Export | | Already Complete | 
