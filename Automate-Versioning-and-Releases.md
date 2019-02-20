@@ -35,9 +35,9 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 ### [.travis.yml](https://github.com/SAP/fundamental-react/blob/master/.travis.yml)
 > **NOTE:** Change the first job/stage to whatever the repo specifically needs in way of linting and testing.
 
-### [scripts/publish_release.sh](https://github.com/SAP/fundamental-react/blob/master/scripts/publish-release.sh)
+### [scripts/publish-release.sh](https://github.com/SAP/fundamental-react/blob/master/scripts/publish-release.sh)
 
-### [ci-scripts/setup_npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup-npm.sh)
+### [ci-scripts/setup-npm.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/setup-npm.sh)
 
 ### [ci-scripts/publish.sh](https://github.com/SAP/fundamental-react/blob/master/ci-scripts/publish.sh)
 
