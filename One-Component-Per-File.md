@@ -30,4 +30,4 @@
 | Toggle | Single Export | | Already Complete | 
 | Tree | | | | 
 
-> Status values are `<blank>`, **Dev**, **PR** and **DONE**.
+> Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
