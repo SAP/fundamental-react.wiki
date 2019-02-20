@@ -2,7 +2,7 @@
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
 | ActionBar | PR | CJ | | 
-| Alert | Dev | Jeffrey | | 
+| Alert | Single Component | | Already Complete | 
 | Breadcrumb | | |  | 
 | Button | | | | 
 | Calendar | |  | | 
