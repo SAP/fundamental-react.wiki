@@ -4,7 +4,7 @@
 1. Remove branch protection from `master`
 1. Delete `master` branch
 1. Rename `develop` branch to `master`
-1. Setup branch protections for `master` and `gh-pages`
+1. Setup branch protections for `master` and `gh-pages` and make `master` default branch
 
 #### Branch Protection Rules
 1. Require pull request reviews before merging
