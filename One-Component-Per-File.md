@@ -5,7 +5,7 @@
 | Alert | Single Component | | Already Complete | 
 | Breadcrumb | Single Component | | Already Complete | 
 | Button | | | | 
-| Calendar | |  | | 
+| Calendar | Single Component | | Already Complete | 
 | ComboBoxInput | | | | 
 | DatePicker | | | | 
 | Dropdown | | | | 
