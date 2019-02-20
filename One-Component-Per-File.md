@@ -3,7 +3,7 @@
 | ---- | ------ | -------- | ----- | 
 | ActionBar | PR | CJ | | 
 | Alert | Single Component | | Already Complete | 
-| Breadcrumb | | |  | 
+| Breadcrumb | Dev | Jeffrey |  | 
 | Button | | | | 
 | Calendar | |  | | 
 | ComboBoxInput | | | | 
