@@ -6,28 +6,28 @@
 | Breadcrumb | Single Component | | Already Complete | 
 | Button | | | | 
 | Calendar | Single Component | | Already Complete | 
-| ComboBoxInput | | | | 
-| DatePicker | | | | 
-| Dropdown | | | | 
+| ComboBoxInput | Single Component | | Already Complete | 
+| DatePicker | Single Component | | Already Complete | 
+| Dropdown | Single Component | | Already Complete | 
 | Forms | | | | 
-| InputGroup | | | | 
+| InputGroup | Single Component | | Already Complete | 
 | ListGroup | | | | 
-| LocalizationEditor | | | | 
+| LocalizationEditor | Single Component | | Already Complete | 
 | MegaMenu | |  | | 
 | Menu | | | | 
-| Modal | | | | 
-| MultiInput | | | |
-| Pagination | | | | 
+| Modal | Single Component | | Already Complete | 
+| MultiInput | Single Component | | Already Complete | 
+| Pagination | Single Component | | Already Complete | 
 | Panel | |  | | 
-| SearchInput | | | | 
-| ShellBar | | | | 
+| SearchInput | Single Component | | Already Complete | 
+| ShellBar | Single Component | | Already Complete | 
 | SideNavigation | | | | 
-| Table | | | |
+| Table | Single Component | | Already Complete | 
 | Tabs | | | |
 | Tile | | | | 
 | Time | | | | 
 | TimePicker | | | |
-| Toggle | | | | 
+| Toggle | Single Component | | Already Complete | 
 | Tree | | | | 
 
 > Status values are `<blank>`, **Dev**, **PR** and **DONE**.
