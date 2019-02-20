@@ -43,16 +43,10 @@ In https://travis-ci.org/SAP/your-repo/settings, add:
 
 ### [package.json](https://github.com/SAP/fundamental-react/blob/master/package.json)
 
-1. Add:
-   ```
-   "bin": {
-       "create-release": "ci-scripts/create-release.js"
-   },
-   ```
 1. Add to `"scripts"`:
    ```
-   "release": "./ci-scripts/publish_release.sh",
-   "release:create": "./ci-scripts/create-release.js",
+   "release": "./scripts/publish-release.sh",
+   "release:create": "create-release",
    "std-version": "standard-version -m \"chore(release): version %s build ${TRAVIS_BUILD_NUMBER} [ci skip]\"",
    ```
 
