@@ -16,6 +16,10 @@ https://stackoverflow.com/questions/16937359/git-copy-file-preserving-history/44
 | DatePicker | Single Export | | Already Complete | 
 | Dropdown | Single Export | | Already Complete | 
 | Forms | | | | 
+| Icon | | | |
+| Identifier | | | |
+| Image | | | |
+| InlineHelp | | | |
 | InputGroup | Single Export | | Already Complete | 
 | ListGroup | | | | 
 | LocalizationEditor | Single Export | | Already Complete | 
@@ -24,6 +28,7 @@ https://stackoverflow.com/questions/16937359/git-copy-file-preserving-history/44
 | MultiInput | Single Export | | Already Complete | 
 | Pagination | Single Export | | Already Complete | 
 | Panel | |  | | 
+| Popover | | | |
 | SearchInput | Single Export | | Already Complete | 
 | ShellBar | Single Export | | Already Complete | 
 | SideNavigation | | | | 
@@ -33,6 +38,7 @@ https://stackoverflow.com/questions/16937359/git-copy-file-preserving-history/44
 | Time | | | | 
 | TimePicker | | | |
 | Toggle | Single Export | | Already Complete | 
-| Tree | | | | 
+| Token | | | |
+| TreeView | | | | 
 
 > Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
