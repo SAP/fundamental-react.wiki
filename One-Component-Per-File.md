@@ -1,3 +1,8 @@
+## How to Preserve Git History
+See here!
+https://stackoverflow.com/questions/16937359/git-copy-file-preserving-history/44036771#44036771
+
+## Component Status
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
