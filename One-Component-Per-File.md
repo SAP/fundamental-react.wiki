@@ -17,7 +17,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | ComboBoxInput | Single Export | | Already Complete | 
 | DatePicker | Single Export | | Already Complete | 
 | Dropdown | Single Export | | Already Complete | 
-| Forms | Dev | CJ | | 
+| Forms | PR | CJ | | 
 | Icon | | | |
 | Identifier | | | |
 | Image | | | |
