@@ -2,6 +2,8 @@
 See here!
 https://stackoverflow.com/questions/16937359/git-copy-file-preserving-history/44036771#44036771
 
+VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/scripts/blob/master/gitcp
+
 ## Component Status
 
 | Component | Status | Assignee | Notes |
