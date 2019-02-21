@@ -18,11 +18,11 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | DatePicker | Single Export | | Already Complete | 
 | Dropdown | Single Export | | Already Complete | 
 | Forms | PR | CJ | | 
-| Icon | | | |
-| Identifier | | | |
-| Image | | | |
-| InlineHelp | | | |
-| InputGroup | Single Export | | Already Complete | 
+| Icon | Single Export | | Already Complete |
+| Identifier | Single Export | | Already Complete |
+| Image | Single Export | | Already Complete |
+| InlineHelp | Single Export | | Already Complete |
+| InputGroup | Dev | CJ |  | 
 | ListGroup | | | | 
 | LocalizationEditor | Single Export | | Already Complete | 
 | Menu | | | | 
