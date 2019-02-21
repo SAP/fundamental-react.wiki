@@ -23,7 +23,7 @@
 | ShellBar | Single Export | | Already Complete | 
 | SideNavigation | | | | 
 | Table | Single Export | | Already Complete | 
-| Tabs | | | |
+| Tabs | DONE | Chris | |
 | Tile | | | | 
 | Time | | | | 
 | TimePicker | | | |
