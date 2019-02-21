@@ -4,7 +4,7 @@
 | ActionBar | PR | CJ | | 
 | Alert | Single Export | | Already Complete | 
 | Breadcrumb | Single Export | | Already Complete | 
-| Badge |  | |  | 
+| Badge | Dev | Jenna |  | 
 | Button | PR | CJ | | 
 | Calendar | Single Export | | Already Complete | 
 | ComboBoxInput | Single Export | | Already Complete | 
