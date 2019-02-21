@@ -14,7 +14,6 @@
 | InputGroup | Single Export | | Already Complete | 
 | ListGroup | | | | 
 | LocalizationEditor | Single Export | | Already Complete | 
-| MegaMenu | |  | | 
 | Menu | | | | 
 | Modal | Single Export | | Already Complete | 
 | MultiInput | Single Export | | Already Complete | 
