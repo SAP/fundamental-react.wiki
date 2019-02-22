@@ -25,7 +25,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | InputGroup | DONE | CJ |  | 
 | ListGroup | PR | CJ | | 
 | LocalizationEditor | Single Export | | Already Complete | 
-| Menu | Dev | CJ | | 
+| Menu | PR | CJ | | 
 | Modal | Single Export | | Already Complete | 
 | MultiInput | Single Export | | Already Complete | 
 | Pagination | Single Export | | Already Complete | 
