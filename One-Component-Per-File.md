@@ -41,6 +41,6 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | TimePicker | | | |
 | Toggle | Single Export | | Already Complete | 
 | Token | | | |
-| TreeView | Dev | Greg | | 
+| TreeView | PR | Greg | | 
 
 > Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
