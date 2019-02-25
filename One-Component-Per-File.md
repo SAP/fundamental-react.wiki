@@ -33,7 +33,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | Popover | | | |
 | SearchInput | Single Export | | Already Complete | 
 | ShellBar | Single Export | | Already Complete | 
-| SideNavigation | Dev | Greg | | 
+| SideNavigation | PR | Greg | | 
 | Table | Single Export | | Already Complete | 
 | Tabs | DONE | Chris | |
 | Tile | PR | Greg | | 
