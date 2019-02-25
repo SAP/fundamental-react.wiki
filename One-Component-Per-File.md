@@ -40,7 +40,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | Time | | | | 
 | TimePicker | | | |
 | Toggle | Single Export | | Already Complete | 
-| Token | | | |
+| Token | Single Export | | Already Complete | 
 | TreeView | PR | Greg | | 
 
 > Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
