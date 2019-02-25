@@ -36,7 +36,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | SideNavigation | | | | 
 | Table | Single Export | | Already Complete | 
 | Tabs | DONE | Chris | |
-| Tile | Dev | Greg | | 
+| Tile | PR | Greg | | 
 | Time | PR | Greg | | 
 | TimePicker | PR | Greg | |
 | Toggle | Single Export | | Already Complete | 
