@@ -11,7 +11,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | ActionBar | DONE | CJ | | 
 | Alert | Single Export | | Already Complete | 
 | Breadcrumb | Single Export | | Already Complete | 
-| Badge | Dev | Jenna |  | 
+| Badge | PR | Jenna |  | 
 | Button | DONE | CJ | | 
 | Calendar | Single Export | | Already Complete | 
 | ComboBoxInput | Single Export | | Already Complete | 
