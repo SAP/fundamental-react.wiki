@@ -29,7 +29,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | Modal | Single Export | | Already Complete | 
 | MultiInput | Single Export | | Already Complete | 
 | Pagination | Single Export | | Already Complete | 
-| Panel | Dev | Greg | | 
+| Panel | PR | Greg | | 
 | Popover | Single Export | | Already Complete | 
 | SearchInput | Single Export | | Already Complete | 
 | ShellBar | Single Export | | Already Complete | 
@@ -41,6 +41,6 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | TimePicker | PR | Greg | |
 | Toggle | Single Export | | Already Complete | 
 | Token | Single Export | | Already Complete | 
-| TreeView | PR | Greg | | 
+| TreeView | DONE | Greg | | 
 
 > Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
