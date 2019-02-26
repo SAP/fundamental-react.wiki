@@ -29,7 +29,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | Modal | Single Export | | Already Complete | 
 | MultiInput | Single Export | | Already Complete | 
 | Pagination | Single Export | | Already Complete | 
-| Panel | PR | Greg | | 
+| Panel | DONE | Greg | | 
 | Popover | Single Export | | Already Complete | 
 | SearchInput | Single Export | | Already Complete | 
 | ShellBar | Single Export | | Already Complete | 
