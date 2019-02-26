@@ -23,7 +23,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | Image | Single Export | | Already Complete |
 | InlineHelp | Single Export | | Already Complete |
 | InputGroup | DONE | CJ |  | 
-| ListGroup | PR | CJ | | 
+| ListGroup | DONE | CJ | | 
 | LocalizationEditor | Single Export | | Already Complete | 
 | Menu | PR | CJ | | 
 | Modal | Single Export | | Already Complete | 
