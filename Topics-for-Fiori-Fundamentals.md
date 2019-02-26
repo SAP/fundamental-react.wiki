@@ -13,3 +13,4 @@
 | Pagination component | _Pending_ | `<a>` tags should be `<button>` |
 | SearchInput component | _Pending_ | should be combobox component |
 | MultiInput component | _Pending_ | `<span role='button'>` should be `<button>` element |
+| | _Pending_ | See [Gist](https://gist.github.com/ChristianKienle/619782c76b0f3165da770aa93018c79b#form-items-require-special-class-depending-on-the-type-of-input-elements) |
