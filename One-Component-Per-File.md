@@ -10,7 +10,7 @@ VERY basic bash script for a `gitcp` command: https://github.com/cjskillingstad/
 | ---- | ------ | -------- | ----- | 
 | ActionBar | DONE | CJ | | 
 | Alert | Single Export | | Already Complete | 
-| Breadcrumb |  | |  | 
+| Breadcrumb | PR | CJ |  | 
 | Badge | DONE | Jenna |  | 
 | Button | DONE | CJ | | 
 | Calendar | Single Export | | Already Complete | 
