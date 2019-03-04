@@ -14,3 +14,4 @@
 | SearchInput component | _Pending_ | should be combobox component |
 | MultiInput component | _Pending_ | `<span role='button'>` should be `<button>` element |
 | Form element construction | _Pending_ | See [Gist](https://gist.github.com/ChristianKienle/619782c76b0f3165da770aa93018c79b#form-items-require-special-class-depending-on-the-type-of-input-elements) for details |
+| What's the difference between `FormSet` and `FormGroup`? | _Pending_ | |
