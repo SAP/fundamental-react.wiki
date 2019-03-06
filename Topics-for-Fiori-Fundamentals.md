@@ -16,3 +16,4 @@
 | Form element construction | _Pending_ | See [Gist](https://gist.github.com/ChristianKienle/619782c76b0f3165da770aa93018c79b#form-items-require-special-class-depending-on-the-type-of-input-elements) for details |
 | What's the difference between `FormSet` and `FormGroup`? | _Pending_ | |
 | Buttons with just icons need `aria-label` | _Pending_ | |
+| Color contrast issues | [#1297](https://github.com/SAP/fundamental/issues/1297) | Links and Medium Buttons do not meet color contrast standards |
