@@ -17,4 +17,4 @@
 | What's the difference between `FormSet` and `FormGroup`? | _Pending_ | |
 | Buttons with just icons need `aria-label` | _Pending_ | |
 | Color contrast issues | [#1297](https://github.com/SAP/fundamental/issues/1297) | Links and Medium Buttons do not meet color contrast standards |
-| Popover styling | [#1286](https://github.com/SAP/fundamental/issues/1286) | Styling changes needed for using popper.js |
+| Popover styling | [#1286](https://github.com/SAP/fundamental/issues/1286) | Styling changes needed for using popper.js. Box shadows should be reworked so components can "flip". |
