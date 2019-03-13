@@ -40,9 +40,11 @@
 .frDocs-Nav {
     color: black;
 }
+
 .frDocs-Nav__item {
     color: white;
 }
+
 .frDocs-Nav__item--active {
     color: yellow;
 }
