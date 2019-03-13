@@ -24,6 +24,7 @@
 
 ### SASS Syntax
 
+#### Option 1
 ```css
 .frDocs-Nav {
     color: black;
@@ -37,6 +38,7 @@
     }
 }
 ```
+#### Option 2
 ```css
 .frDocs-Nav {
     color: black;
