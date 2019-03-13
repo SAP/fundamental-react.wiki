@@ -31,3 +31,11 @@
     }
 }
 ```
+```css
+.frDocs-Nav {
+}
+.frDocs-Nav__item {
+}
+.frDocs-Nav__item--active {
+}
+```
