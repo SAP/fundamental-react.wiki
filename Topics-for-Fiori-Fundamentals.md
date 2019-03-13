@@ -22,7 +22,8 @@
 
 ## Examples
 
-### Example 1
+### SASS Syntax
+
 ```css
 .frDocs-Nav {
     color: black;
