@@ -24,9 +24,10 @@
 
 ### Example 1
 ```css
-.fd-foo {
-    &__body {
-        color: black;
+.frDocs-Nav {
+    &__item {
+        &--active {
+        }
     }
 }
 ```
