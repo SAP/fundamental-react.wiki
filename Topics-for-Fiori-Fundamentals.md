@@ -18,9 +18,9 @@
 | Buttons with just icons need `aria-label` | _Pending_ | |
 | Color contrast issues | [#1297](https://github.com/SAP/fundamental/issues/1297) | Links and Medium Buttons do not meet color contrast standards |
 | Popover styling | [#1286](https://github.com/SAP/fundamental/issues/1286) | Styling changes needed for using popper.js. Box shadows should be reworked so components can "flip". The markup for a "popper" overlay is also different. |
-| Use of sass to build full class names | _Pending_ | Should the `*.scss` files leverage sass's ability to concatenate strings to build full class names or should each block have the full class name? See **Example #1** below. |
+| Use of sass to build full class names | _Pending_ | Should the `*.scss` files leverage sass's ability to concatenate strings to build full class names or should each block have the full class name? See **Example 1** below. |
 
-Example #1:
+## Example 1
 ```css
 .fd-foo {
     &__body {
