@@ -25,17 +25,25 @@
 ### Example 1
 ```css
 .frDocs-Nav {
+    color: black;
+
     &__item {
+        color: white;
+
         &--active {
+            color: yellow;
         }
     }
 }
 ```
 ```css
 .frDocs-Nav {
+    color: black;
 }
 .frDocs-Nav__item {
+    color: white;
 }
 .frDocs-Nav__item--active {
+    color: yellow;
 }
 ```
