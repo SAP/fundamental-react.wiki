@@ -8,7 +8,7 @@
 | Popover component | _Pending_ | replace `<div className='fd-popover__control'>` with `<button>` |
 | Menu component | _Pending_ | `<ul>` add `role='menu`, `<li>` add `role='presentation`, `<a>` add `role='menuitem` and `tabIndex='-1'` |
 | Calendar component | _Pending_ | months and years lists: `<span>` tag to become a `<button>`. Table cells should have `role='cell`' instead of `role='gridcell'` because they are clickable |
-| Icon component | _Pending_ | per "Icons can be used adaptively if desired, but at this point they are used more as visual elements within other components", we need to be able to render both a <span> and <button>` |
+| Icon component | _Pending_ | per "Icons can be used adaptively if desired, but at this point they are used more as visual elements within other components", we need to be able to render both a` <span>` and `<button>` |
 | Shellbar Component | _Pending_ | Logo & LogoSAP: `<a>` tag to become a `<button>`, nav-back: `<span>` becomes `<button>`, productSwitcherList: `<a>` tag to become a `<button>` |
 | Pagination component | _Pending_ | `<a>` tags should be `<button>` |
 | SearchInput component | _Pending_ | should be combobox component |
