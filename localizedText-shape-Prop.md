@@ -18,7 +18,7 @@ localizedText for all fundamental-react components.
 | Identifier | - | Hannah | No Localized Text |
 | Image | - | Hannah | No Localized Text |
 | InlineHelp | - | Hannah | No Localized Text |
-| InputGroup | ||  | 
+| InputGroup | _resolved - waiting on initial PR_ | Hannah |  | 
 | ListGroup | | | | 
 | LocalizationEditor | | | | 
 | Menu |  | | | 
