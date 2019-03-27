@@ -23,8 +23,8 @@ localizedText for all fundamental-react components.
 | LocalizationEditor | | Hannah | Should language: EN, ES, PL, CH be localized? | 
 | Menu | - | Hannah | No localized text | 
 | Modal | _resolved - waiting on initial PR_ | Hannah | | 
-| MultiInput | _in progress_ | Hannah | | 
-| Pagination | | | | 
+| MultiInput | _resolved - waiting on initial PR_ | Hannah | | 
+| Pagination | _in progress_ | Hannah | | 
 | Panel | || | 
 | Popover | | | | 
 | SearchInput | | | | 
