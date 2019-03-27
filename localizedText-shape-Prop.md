@@ -6,7 +6,7 @@ localizedText for all fundamental-react components.
 | ---- | ------ | -------- | ----- | 
 | ActionBar | - | Hannah | No Localized Text | 
 | Alert | _resolved - waiting on initial PR_ | Hannah | | 
-| Breadcrumb | | Hannah| | 
+| Breadcrumb | - | Hannah| No Localized Text | 
 | Badge | |  | | 
 | Button | |Leanne Rivera| | 
 | Calendar | | | | 
