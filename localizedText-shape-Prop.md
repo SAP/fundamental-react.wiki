@@ -13,7 +13,7 @@ localizedText for all fundamental-react components.
 | ComboBoxInput | - | Hannah | No Localized Text | 
 | DatePicker | | | | 
 | Dropdown | - | Hannah | No Localized Text| 
-| Forms | || | 
+| Forms | - | Hannah | No Localized Text | 
 | Icon | | | |
 | Identifier |  | | |
 | Image | | | |
