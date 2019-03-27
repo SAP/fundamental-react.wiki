@@ -35,8 +35,8 @@ localizedText for all fundamental-react components.
 | Tile | - | Hannah | No localized text | 
 | Time |  |  | | 
 | TimePicker |  |  | |
-| Toggle |  | | | 
-| Token |  | |  | 
-| TreeView | |  | | 
+| Toggle | - | Hannah | No localized text | 
+| Token | - | Hannah | No localized text | 
+| TreeView | - | Hannah | No localized text | 
 
 > Status values are `<blank>`, **Single Export**, **Dev**, **PR** and **DONE**.
