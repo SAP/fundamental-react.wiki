@@ -12,7 +12,7 @@ localizedText for all fundamental-react components.
 | Calendar | | | | 
 | ComboBoxInput | - | Hannah | No Localized Text | 
 | DatePicker | | | | 
-| Dropdown || || 
+| Dropdown | - | Hannah | No Localized Text| 
 | Forms | || | 
 | Icon | | | |
 | Identifier |  | | |
