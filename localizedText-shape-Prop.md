@@ -9,7 +9,7 @@ localizedText for all fundamental-react components.
 | Breadcrumb | - | Hannah| No Localized Text | 
 | Badge | - |  | No Localized Text | 
 | Button | |Leanne Rivera| | 
-| Calendar | | | | 
+| Calendar | _in progress_ | Hannah | | 
 | ComboBoxInput | - | Hannah | No Localized Text | 
 | DatePicker | | | | 
 | Dropdown | - | Hannah | No Localized Text| 
