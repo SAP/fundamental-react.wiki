@@ -4,7 +4,7 @@ localizedText for all fundamental-react components.
 
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
-| ActionBar |  | | | 
+| ActionBar | - | Hannah | No Localized Text | 
 | Alert |  | | | 
 | Breadcrumb | || | 
 | Badge | |  | | 
