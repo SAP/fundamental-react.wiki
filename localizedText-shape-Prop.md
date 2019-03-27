@@ -21,8 +21,8 @@ localizedText for all fundamental-react components.
 | InputGroup | _resolved - waiting on initial PR_ | Hannah |  | 
 | ListGroup | - | Hannah | No localized text | 
 | LocalizationEditor | | Hannah | Should language: EN, ES, PL, CH be localized? | 
-| Menu |  | | | 
-| Modal |  | | | 
+| Menu | - | Hannah | No localized text | 
+| Modal | _in progress_ | Hannah | | 
 | MultiInput | | | | 
 | Pagination | | | | 
 | Panel | || | 
