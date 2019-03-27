@@ -32,7 +32,7 @@ localizedText for all fundamental-react components.
 | SideNavigation | - | Hannah | No localized text | 
 | Table | - | Hannah | No localized text | 
 | Tabs | - | Hannah | No localized text |
-| Tile |  |  | | 
+| Tile | - | Hannah | No localized text | 
 | Time |  |  | | 
 | TimePicker |  |  | |
 | Toggle |  | | | 
