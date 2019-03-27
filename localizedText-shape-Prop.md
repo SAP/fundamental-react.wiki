@@ -14,7 +14,7 @@ localizedText for all fundamental-react components.
 | DatePicker | | | | 
 | Dropdown | - | Hannah | No Localized Text| 
 | Forms | - | Hannah | No Localized Text | 
-| Icon | | | |
+| Icon | - | Hannah | No Localized Text |
 | Identifier |  | | |
 | Image | | | |
 | InlineHelp | | | |
