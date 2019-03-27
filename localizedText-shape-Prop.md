@@ -15,8 +15,8 @@ localizedText for all fundamental-react components.
 | Dropdown | - | Hannah | No Localized Text| 
 | Forms | - | Hannah | No Localized Text | 
 | Icon | - | Hannah | No Localized Text |
-| Identifier |  | | |
-| Image | | | |
+| Identifier | - | Hannah | No Localized Text |
+| Image | - | Hannah | No Localized Text |
 | InlineHelp | | | |
 | InputGroup | ||  | 
 | ListGroup | | | | 
