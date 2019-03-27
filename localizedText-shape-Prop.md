@@ -29,9 +29,9 @@ localizedText for all fundamental-react components.
 | Popover | - | Hannah | No localized text | 
 | SearchInput | - | Hannah | No localized text | 
 | ShellBar | _resolved - waiting on initial PR_ | Hannah | | 
-| SideNavigation || | | 
-| Table |  | | | 
-| Tabs |  | | |
+| SideNavigation | - | Hannah | No localized text | 
+| Table | - | Hannah | No localized text | 
+| Tabs | - | Hannah | No localized text |
 | Tile |  |  | | 
 | Time |  |  | | 
 | TimePicker |  |  | |
