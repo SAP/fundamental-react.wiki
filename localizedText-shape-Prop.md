@@ -8,7 +8,7 @@ localizedText for all fundamental-react components.
 | Alert |  | | | 
 | Breadcrumb | || | 
 | Badge | |  | | 
-| Button | |Leanne| | 
+| Button | |Leanne Rivera| | 
 | Calendar | | | | 
 | ComboBoxInput | | | | 
 | DatePicker | | | | 
