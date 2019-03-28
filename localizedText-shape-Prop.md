@@ -5,7 +5,7 @@ localizedText for all fundamental-react components.
 | Component | Status | Assignee | Notes |
 | ---- | ------ | -------- | ----- | 
 | ActionBar | - | Hannah | No Localized Text | 
-| Alert | _resolved - waiting on initial PR_ | Hannah | | 
+| Alert | _in PR review_ | Hannah | | 
 | Breadcrumb | - | Hannah| No Localized Text | 
 | Badge | - |  | No Localized Text | 
 | Button | |Leanne Rivera| | 
@@ -18,13 +18,13 @@ localizedText for all fundamental-react components.
 | Identifier | - | Hannah | No Localized Text |
 | Image | - | Hannah | No Localized Text |
 | InlineHelp | - | Hannah | No Localized Text |
-| InputGroup | _resolved - waiting on initial PR_ | Hannah |  | 
+| InputGroup | _in PR review_ | Hannah |  | 
 | ListGroup | - | Hannah | No localized text | 
 | LocalizationEditor | | Hannah | Should language: EN, ES, PL, CH be localized? | 
 | Menu | - | Hannah | No localized text | 
 | Modal | _resolved - waiting on initial PR_ | Hannah | | 
 | MultiInput | _resolved - waiting on initial PR_ | Hannah | | 
-| Pagination | _resolved - waiting on initial PR_ | Hannah | | 
+| Pagination | _in PR review_ | Hannah | | 
 | Panel | - | Hannah | No localized text | 
 | Popover | - | Hannah | No localized text | 
 | SearchInput | - | Hannah | No localized text | 
