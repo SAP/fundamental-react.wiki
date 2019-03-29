@@ -34,7 +34,7 @@ localizedText for all fundamental-react components.
 | Tabs | - | Hannah | No localized text |
 | Tile | - | Hannah | No localized text | 
 | Time |  |  | | 
-| TimePicker |  |  | |
+| TimePicker | _in progress_ | Hannah | |
 | Toggle | - | Hannah | No localized text | 
 | Token | - | Hannah | No localized text | 
 | TreeView | - | Hannah | No localized text | 
