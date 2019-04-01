@@ -9,7 +9,7 @@ localizedText for all fundamental-react components.
 | Breadcrumb | - | Hannah| No Localized Text | 
 | Badge | - |  | No Localized Text | 
 | Button | - | Hannah| No localized text | 
-| Calendar | _in progress_ | Hannah | | 
+| Calendar | _in PR review_ | Hannah | | 
 | ComboBoxInput | - | Hannah | No Localized Text | 
 | DatePicker | | | | 
 | Dropdown | - | Hannah | No Localized Text| 
@@ -18,11 +18,11 @@ localizedText for all fundamental-react components.
 | Identifier | - | Hannah | No Localized Text |
 | Image | - | Hannah | No Localized Text |
 | InlineHelp | - | Hannah | No Localized Text |
-| InputGroup | _in PR review_ | Hannah |  | 
+| InputGroup | _merged_ | Hannah |  | 
 | ListGroup | - | Hannah | No localized text | 
 | LocalizationEditor | | Hannah | Should language: EN, ES, PL, CH be localized? | 
 | Menu | - | Hannah | No localized text | 
-| Modal | _in PR review_ | Hannah | | 
+| Modal | _merged_ | Hannah | | 
 | MultiInput | _merged_ | Hannah | | 
 | Pagination | _merged_ | Hannah | | 
 | Panel | - | Hannah | No localized text | 
