@@ -9,7 +9,7 @@ localizedText for all fundamental-react components.
 | Breadcrumb | - | Hannah| No Localized Text | 
 | Badge | - |  | No Localized Text | 
 | Button | - | Hannah| No localized text | 
-| Calendar | _in PR review_ | Hannah | | 
+| Calendar | _merged_ | Hannah | | 
 | ComboBoxInput | - | Hannah | No Localized Text | 
 | DatePicker | | | | 
 | Dropdown | - | Hannah | No Localized Text| 
@@ -33,8 +33,8 @@ localizedText for all fundamental-react components.
 | Table | - | Hannah | No localized text | 
 | Tabs | - | Hannah | No localized text |
 | Tile | - | Hannah | No localized text | 
-| Time |  |  | | 
-| TimePicker | _in progress_ | Hannah | |
+| Time | _merged_ | Hannah | | 
+| TimePicker | _merged_ | Hannah | |
 | Toggle | - | Hannah | No localized text | 
 | Token | - | Hannah | No localized text | 
 | TreeView | - | Hannah | No localized text | 
