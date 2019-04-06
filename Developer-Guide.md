@@ -41,7 +41,7 @@ npm run lint
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 
 - `fix:` bug fixes in the distribution package code
-  - will increment the [MAJOR].[MINOR].[**PATCH**] version number
+  - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will show up in the **Bug Fixes** section in the release notes
 - `feat:` new features in the distribution package code
   - will increment the minor version number
@@ -50,4 +50,3 @@ When authoring a change, create a pull request with the title beginning with one
 
 
 When merging a pull request, make sure the title of the merge commit starts with one of those prefixes.  This is used by [`standard-version`](https://github.com/conventional-changelog/standard-version) to increment the package version and update the `CHANGELOG.md` file and is also used to generate release notes when publishing releases.
-
