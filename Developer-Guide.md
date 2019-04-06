@@ -46,4 +46,4 @@ When authoring a change, create a pull request with the title beginning with one
 * `chore:` infrastructure/internal changes that don’t affect the distribution package code or the documentation pages/content
 
 
-Additionally, when merging a pull request, make sure the title of the merge commit starts with one of those prefixes.  This is used by `standard-version` to increment the package version and update the CHANGELOG.md file and is also used to generate release notes when publishing releases.
+Additionally, when merging a pull request, make sure the title of the merge commit starts with one of those prefixes.  This is used by [`standard-version`](https://github.com/conventional-changelog/standard-version) to increment the package version and update the CHANGELOG.md file and is also used to generate release notes when publishing releases.
