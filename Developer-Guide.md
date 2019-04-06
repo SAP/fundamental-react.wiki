@@ -40,7 +40,7 @@ npm run lint
 
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 
-- `fix:` - bug fixes in the distribution package code
+- `fix:` > bug fixes in the distribution package code
   - will increment the patch version
   - will show up in the **Bug Fixes** section in the release notes
 - `feat:` new features in the distribution package code
