@@ -45,4 +45,5 @@ When authoring a change, create a pull request with the title beginning with one
 * `docs:` any changes to the documentation pages/content (fixes or features)
 * `chore:` infrastructure/internal changes that don’t affect the distribution package code or the documentation pages/content
 
+
 Additionally, when merging a pull request, make sure the title of the merge commit starts with one of those prefixes.  This is used by `standard-version` to increment the package version and update the CHANGELOG.md file and is also used to generate release notes when publishing releases.
