@@ -38,7 +38,7 @@ npm run lint
 
 ## Pull Requests
 
-When authoring a change, create a pull request with the title beginning with one of the four prefixes listed below:
+When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 
 * `fix:` bug fixes in the distribution package code
 * `feat:` new features in the distribution package code
