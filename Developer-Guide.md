@@ -35,3 +35,12 @@ npm run test:coverage
 ```
 npm run lint
 ```
+
+## Pull Requests
+
+When authoring a change, create a pull request with the title beginning with one of the four prefixes listed below:
+
+* `fix:` bug fixes in the distribution package code
+* `feat:` new features in the distribution package code
+* `docs:` any changes to the documentation pages/content (fixes or features)
+* `chore:` infrastructure/internal changes that don’t affect the distribution package code or the documentation pages/content
