@@ -40,10 +40,11 @@ npm run lint
 
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 
-- `fix:` = bug fixes in the distribution package code
-  - will increment the patch version
+- `fix:` bug fixes in the distribution package code
+  - will increment the `[MAJOR].[MINOR].[**PATCH**]` version number
   - will show up in the **Bug Fixes** section in the release notes
 - `feat:` new features in the distribution package code
+  - will increment the minor version number
 - `docs:` any changes to the documentation pages/content (fixes or features)
 - `chore:` infrastructure/internal changes that don’t affect the distribution package code or the documentation pages/content
 
