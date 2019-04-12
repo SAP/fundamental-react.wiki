@@ -1,7 +1,7 @@
 | Component          | Status | Assignee | Notes |
 |--------------------|--------|----------|-------|
-| ActionBar          |_Inprogress_ | Hannah   |       |
-| Alert              |        |          |       |
+| ActionBar          |_N/A_ | Hannah   |       |
+| Alert              |_in progress_    | Hannah   |  Close Button  |
 | Breadcrumb         |        |          |       |
 | Badge              |        |          |       |
 | Button             |        |          |       |
