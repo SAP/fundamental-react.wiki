@@ -1,9 +1,9 @@
 | Component          | Status | Assignee | Notes |
 |--------------------|--------|----------|-------|
-| ActionBar          |_N/A_ | Hannah   |       |
-| Alert              |_complete-needs review_    | Hannah   |  Close Button  |
-| Breadcrumb         |   N/A     |     Hannah     |    Q:Need callback for links?   |
-| Badge              |        |          |       |
+| ActionBar          |_N/A_   | Hannah   |       |
+| Alert              |_complete-needs review_  | Hannah   |  Close Button  |
+| Breadcrumb         |   N/A  |Hannah    |    Q:Need callback for links?   |
+| Badge              |   N/A  |Hannah    |       |
 | Button             |        |          |       |
 | Calendar           |        |          |       |
 | ComboBoxInput      |        |          |       |
