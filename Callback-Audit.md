@@ -14,7 +14,7 @@
 | Identifier         |  🍏 |  Hannah   |  N/A  |
 | Image              | 🍏 | Hannah  |  N/A  |
 | InlineHelp         | 🍏  | Hannah | N/A  |
-| InputGroup         | 💛  |  Hannah  |       |
+| InputGroup         | 🔴  |  Hannah  |       |
 | ListGroup          | 🍏  | Hannah | N/A  |
 | LocalizationEditor |  🍏   |  Hannah  | N/A |
 | Menu               | 🍏   |Hannah    | N/A  |
