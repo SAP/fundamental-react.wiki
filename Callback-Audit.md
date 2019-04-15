@@ -24,7 +24,7 @@
 | Panel              |        |          |       |
 | Popover            |        |          |       |
 | SearchInput        |        |          |       |
-| ShellBar           |        |          |       |
+| ShellBar           |     🔴    |          |       |
 | SideNavigation     |     🍏    |          |       |
 | Table              |   🍏      |          |       |
 | Tabs               |     🍏    |          |       |
