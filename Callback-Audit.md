@@ -22,15 +22,15 @@
 | MultiInput         |        |          |       |
 | Pagination         |        |          |       |
 | Panel              |        |          |       |
-| Popover            |        |          |       |
-| SearchInput        |    💛     |  Jenna        |       |
+| Popover            |     💛    |  Jenna        |       |
+| SearchInput        |    🔴      |       | blocked by component refactor      |
 | ShellBar           |     🔴    |          |       |
 | SideNavigation     |     🍏    |          |       |
 | Table              |   🍏      |          |       |
 | Tabs               |     🍏    |          |       |
 | Tile               |   🍏      |          |       |
-| Time               |    🔴     |          |       |
-| TimePicker         |   🔴      |          |       |
+| Time               |    🔴     |          |  blocked by component refactor     |
+| TimePicker         |   🔴      |          |    blocked by component refactor   |
 | Toggle             |  🍏       |          |       |
 | Token              |   🍏      |     Jenna     |       |
 | TreeView           |   🍏      |  Jenna        |       |
