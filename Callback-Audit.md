@@ -27,10 +27,10 @@
 | ShellBar           |        |          |       |
 | SideNavigation     |        |          |       |
 | Table              |        |          |       |
-| Tabs               |        |          |       |
-| Tile               |        |          |       |
-| Time               |        |          |       |
-| TimePicker         |        |          |       |
-| Toggle             |        |          |       |
-| Token              |        |     Jenna     |       |
+| Tabs               |     🍏    |          |       |
+| Tile               |   🍏      |          |       |
+| Time               |    🔴     |          |       |
+| TimePicker         |   🔴      |          |       |
+| Toggle             |  🍏       |          |       |
+| Token              |   🍏      |     Jenna     |       |
 | TreeView           |   🍏      |  Jenna        |       |
