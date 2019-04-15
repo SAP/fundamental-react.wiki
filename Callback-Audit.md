@@ -18,7 +18,7 @@
 | ListGroup          | 🍏  | Hannah | N/A  |
 | LocalizationEditor |  🍏   |  Hannah  | N/A |
 | Menu               | 🍏   |Hannah    | N/A  |
-| Modal              |        |          |       |
+| Modal              | 💛   |  Hannah  |       |
 | MultiInput         |     💛    |  Jenna        |       |
 | Pagination         |     🍏    |          |       |
 | Panel              |    🍏     |          |       |
