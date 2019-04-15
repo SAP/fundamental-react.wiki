@@ -5,12 +5,12 @@
 | Breadcrumb         |   🍏  |Hannah    |    N/A   |
 | Badge              |  🍏 |Hannah    |   N/A    |
 | Button             | 🍏   |Hannah    |    N/A   |
-| Calendar           |        |          |       |
-| ComboBoxInput      |        |          |       |
-| DatePicker         |        |          |       |
-| Dropdown           |        |          |       |
-| Forms              |        |          |       |
-| Icon               |        |          |       |
+| Calendar           | 🔴     |  Hannah  |  Wait for later  |
+| ComboBoxInput      | 🍏     | Hannah   |  N/A     |
+| DatePicker         |   🔴   |   Hannah | Wait for later      |
+| Dropdown           |  🍏    |  Hannah  |  N/A     |
+| Forms              |   🍏  |  Hannah   |  N/A   |
+| Icon               |  🍏  |  Hannah   |  N/A  |
 | Identifier         |        |          |       |
 | Image              |        |          |       |
 | InlineHelp         |        |          |       |
