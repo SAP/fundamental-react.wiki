@@ -25,8 +25,8 @@
 | Popover            |        |          |       |
 | SearchInput        |        |          |       |
 | ShellBar           |        |          |       |
-| SideNavigation     |        |          |       |
-| Table              |        |          |       |
+| SideNavigation     |     🍏    |          |       |
+| Table              |   🍏      |          |       |
 | Tabs               |     🍏    |          |       |
 | Tile               |   🍏      |          |       |
 | Time               |    🔴     |          |       |
