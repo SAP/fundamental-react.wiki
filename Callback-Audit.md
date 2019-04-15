@@ -23,7 +23,7 @@
 | Pagination         |        |          |       |
 | Panel              |        |          |       |
 | Popover            |        |          |       |
-| SearchInput        |        |          |       |
+| SearchInput        |    💛     |  Jenna        |       |
 | ShellBar           |     🔴    |          |       |
 | SideNavigation     |     🍏    |          |       |
 | Table              |   🍏      |          |       |
