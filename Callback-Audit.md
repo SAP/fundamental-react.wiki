@@ -15,9 +15,9 @@
 | Image              | 🍏 | Hannah  |  N/A  |
 | InlineHelp         | 🍏  | Hannah | N/A  |
 | InputGroup         | 💛  |  Hannah  |       |
-| ListGroup          |        |          |       |
-| LocalizationEditor |        |          |       |
-| Menu               |        |          |       |
+| ListGroup          | 🍏  | Hannah | N/A  |
+| LocalizationEditor |  🍏   |  Hannah  | N/A |
+| Menu               | 🍏   |Hannah    | N/A  |
 | Modal              |        |          |       |
 | MultiInput         |        |          |       |
 | Pagination         |        |          |       |
