@@ -32,5 +32,5 @@
 | Time               |        |          |       |
 | TimePicker         |        |          |       |
 | Toggle             |        |          |       |
-| Token              |        |          |       |
-| TreeView           |        |  Jenna        |       |
+| Token              |        |     Jenna     |       |
+| TreeView           |   🍏      |  Jenna        |       |
