@@ -22,7 +22,7 @@
 | MultiInput         |        |          |       |
 | Pagination         |        |          |       |
 | Panel              |        |          |       |
-| Popover            |     💛    |  Jenna        |       |
+| Popover            |     🍏     |        |       |
 | SearchInput        |    🔴      |       | blocked by component refactor      |
 | ShellBar           |     🔴    |          |       |
 | SideNavigation     |     🍏    |          |       |
