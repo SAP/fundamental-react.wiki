@@ -5,16 +5,16 @@
 | Breadcrumb         |   🍏  |Hannah    |    N/A   |
 | Badge              |  🍏 |Hannah    |   N/A    |
 | Button             | 🍏   |Hannah    |    N/A   |
-| Calendar           | 🔴     |  Hannah  |  Wait for later  |
+| Calendar           | 🔴     |  Hannah  |Blocked by component refactor  |
 | ComboBoxInput      | 🍏     | Hannah   |  N/A     |
-| DatePicker         |   🔴   |   Hannah | Wait for later      |
+| DatePicker         |   🔴   |   Hannah | Blocked by component refactor  |
 | Dropdown           |  🍏    |  Hannah  |  N/A     |
 | Forms              |   🍏  |  Hannah   |  N/A   |
 | Icon               |  🍏  |  Hannah   |  N/A  |
 | Identifier         |  🍏 |  Hannah   |  N/A  |
 | Image              | 🍏 | Hannah  |  N/A  |
 | InlineHelp         | 🍏  | Hannah | N/A  |
-| InputGroup         | 🔴  |  Hannah  |       |
+| InputGroup         | 🔴  |  Hannah  | Blocked by component refactor |
 | ListGroup          | 🍏  | Hannah | N/A  |
 | LocalizationEditor |  🍏   |  Hannah  | N/A |
 | Menu               | 🍏   |Hannah    | N/A  |
