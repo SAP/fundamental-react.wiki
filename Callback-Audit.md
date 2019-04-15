@@ -1,10 +1,10 @@
 | Component          | Status | Assignee | Notes |
 |--------------------|--------|----------|-------|
-| ActionBar          |_N/A_   | Hannah   |       |
-| Alert              |_complete-needs review_  | Hannah   |  Close Button  |
-| Breadcrumb         |   N/A  |Hannah    |    Q:Need callback for links?   |
-| Badge              |   N/A  |Hannah    |       |
-| Button             | :green_circle:  |Hannah    |    N/A   |
+| ActionBar          | 🍏  | Hannah   |    N/A   |
+| Alert              | 🍏  | Hannah   |  Close Button  |
+| Breadcrumb         |   🍏  |Hannah    |    N/A   |
+| Badge              |  🍏 |Hannah    |   N/A    |
+| Button             | 🍏   |Hannah    |    N/A   |
 | Calendar           |        |          |       |
 | ComboBoxInput      |        |          |       |
 | DatePicker         |        |          |       |
