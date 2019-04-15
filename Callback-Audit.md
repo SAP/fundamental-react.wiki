@@ -11,10 +11,10 @@
 | Dropdown           |  🍏    |  Hannah  |  N/A     |
 | Forms              |   🍏  |  Hannah   |  N/A   |
 | Icon               |  🍏  |  Hannah   |  N/A  |
-| Identifier         |        |          |       |
-| Image              |        |          |       |
-| InlineHelp         |        |          |       |
-| InputGroup         |        |          |       |
+| Identifier         |  🍏 |  Hannah   |  N/A  |
+| Image              | 🍏 | Hannah  |  N/A  |
+| InlineHelp         | 🍏  | Hannah | N/A  |
+| InputGroup         | 💛  |  Hannah  |       |
 | ListGroup          |        |          |       |
 | LocalizationEditor |        |          |       |
 | Menu               |        |          |       |
