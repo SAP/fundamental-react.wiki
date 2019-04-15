@@ -20,8 +20,8 @@
 | Menu               | 🍏   |Hannah    | N/A  |
 | Modal              |        |          |       |
 | MultiInput         |        |          |       |
-| Pagination         |        |          |       |
-| Panel              |        |          |       |
+| Pagination         |     🍏    |          |       |
+| Panel              |    🍏     |          |       |
 | Popover            |     🍏     |        |       |
 | SearchInput        |    🔴      |       | blocked by component refactor      |
 | ShellBar           |     🔴    |          |       |
