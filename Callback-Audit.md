@@ -19,7 +19,7 @@
 | LocalizationEditor |  🍏   |  Hannah  | N/A |
 | Menu               | 🍏   |Hannah    | N/A  |
 | Modal              | 💛   |  Hannah  |       |
-| MultiInput         |     💛    |  Jenna        |       |
+| MultiInput         |     🍏     |  Jenna        |       |
 | Pagination         |     🍏    |          |       |
 | Panel              |    🍏     |          |       |
 | Popover            |     🍏     |        |       |
