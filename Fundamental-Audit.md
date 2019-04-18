@@ -46,11 +46,11 @@
 * ❗️ means rework is needed. Blocked, until a date time library is designated and components are refactored.
 
 ## Risks
-| name  | status |
-| ----- | ------ |
-| CI Stabilization (Travis) | 🔴 |
+| name  | status | Details |
+| ----- | ------ | ------- |
+| CI Stabilization (Travis) | 🔴 | Due to stability questions, this may eventually be needed |
 
-## Risks
+## Important but not blocking
 | Name  | Status | Links |
 | ----- | ------ | ----- |
 | Focus/State (A11y) | 🔴 | [1323](https://github.com/SAP/fundamental/issues/1323), [1277](https://github.com/SAP/fundamental/issues/1277) |
