@@ -4,7 +4,7 @@
 | Tests are broken out to widgets | 🔴     | Snapshot / Unit Tests | Currently grouped together |
 | Puppeteer is available          | 🔴     | Keyboard Integration  |  |
 | CSS build process streamlined   | 🔴     | CSS SelfCont & IE11       | In Fiori-Fundamentals |
-| Which widgets as a Pattern      | 🔴     | N/A       | |
+| Which widgets as a Pattern      | 🔴     | All Widgets | |
 
 ## Epic Individual Swim-lanes
 | Component | CSS Self Cont & Over | Snap shot Test | Call back | Axe Core Test | Unit Test | A11y | Kybd Int | IE11 | Docs |
