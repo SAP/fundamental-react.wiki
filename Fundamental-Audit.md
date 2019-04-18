@@ -1,3 +1,5 @@
+MOVED TO https://github.com/SAP/fundamental-react/wiki/Fundamental-Audit
+
 ## Epic Global Swim-lanes
 | Global Topic                    | Status | Blocking  | Links & Notes |
 | ------------------------------- | ------ | --------- | ------------- |
