@@ -1,7 +1,7 @@
 ## Epic Global Swim-lanes
 | Global Topic                    | Status | Blocking  | Links & Notes |
 | ------------------------------- | ------ | --------- | ------------- |
-| Tests are broken out to widgets | 🔴     | Snapshot / Unit Tests | Currently grouped together |
+| Tests are broken out to widgets | ✅     | Snapshot / Unit Tests |  |
 | Puppeteer is available          | 🔴     | Keyboard Integration  |  |
 | CSS build process streamlined   | 🔴     | CSS SelfCont & IE11       | In Fiori-Fundamentals |
 | Which widgets as a Pattern      | 🔴     | All Widgets | |
