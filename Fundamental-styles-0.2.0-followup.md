@@ -1,5 +1,4 @@
 1. Alert
-     - create `Link` component
      - replace `fd-alert___close` with skinned `Button` (must be done in FS first)
 1. ComboboxInput
      - rebuild with InputGroup component
@@ -27,6 +26,19 @@
 1. MultiInput
     - implement shortid
     - replace `li` with `Menu.Item` (once FS fixes menu_item issue for class on li not children)
-
-
-TO DO: multi input tag logic
+1. Table
+    - select all in rich table example doesn't work
+1. Timepicker
+    - rewrite with InputGroup
+1. Popover implementation library styles solutions (different than fundamental-styles)
+    - ComboBox: width of overlay
+   - DatePicker: Calendar needs padding inside the Popover body + width of overlay
+    - TimePicker: width of overlay + padding for `Time`
+ 
+TO DO: 
+* multi input tag logic
+* searchinput body??? + update the one in docs
+* shellbar wtf
+* toggle wtf
+* checkboxes + radio buttons broken :( 
+* update tests
