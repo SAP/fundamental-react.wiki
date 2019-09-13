@@ -26,13 +26,4 @@
     - ComboBox, MultiInput, DatePicker, Timepicker, SearchInput: width of overlay
    - DatePicker: Calendar needs padding inside the Popover body
     - TimePicker: padding for `Time`
-   
- 
-TO DO: 
-* shellbar wtf
-* update tests
-
-
-* toggle (should be fixed by updating fs)
-* checkboxes + radio buttons broken (should be fixed by updating fs)
-* select all in rich table example doesn't work (should be fixed by updating fs)
+  
