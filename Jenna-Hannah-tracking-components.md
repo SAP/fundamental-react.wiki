@@ -14,8 +14,8 @@
 | DatePicker    | x       | x      |    class   | x         |              |
 | Dropdown      | x       | x      | x          | x         | x            |
 | Checkbox      | x       | x      | x         |    x       |              |
-|FormRadioGroup |  x      |   x     |     class      |       x    |              |
-|               |         |        |           |           |              |
+|FormRadioGroup |  x      |   x    |  class    |      x    |              |
+| InputGroup    |         |        |   class   |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
@@ -63,3 +63,4 @@ Hannah
 1. Icon
 1. Identifier
 1. Image
+1. InlineHelp
