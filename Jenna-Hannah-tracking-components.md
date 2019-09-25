@@ -41,12 +41,13 @@ fix build index script
 
 
 Steps for functional components:
-wrap in withStyles
-add storybook examples
-pass props to component - disableStyles, customStyles, useIcons (only if component needs icons - see fundamental-styles old src/ directory)
-add proptypes for new props
-wrap with React.forwardRef
-add test for forwarding refs
+1. remove css import
+1. wrap in withStyles
+1. add storybook examples
+1. pass props to component - disableStyles, customStyles, useIcons (only if component needs icons - see fundamental-styles old src/ directory)
+1. add proptypes for new props
+1. wrap with React.forwardRef
+1. add test for forwarding refs
 
 Hannah
 1. FormFielset
