@@ -35,7 +35,7 @@
 
 
 
-TO DO:
+Jenna TO DO:
 withStyles - unit tests
 fix build index script
 
@@ -45,6 +45,7 @@ Steps for functional components:
 1. wrap in withStyles
 1. add storybook examples
 1. pass props to component - disableStyles, customStyles, useIcons (only if component needs icons - see fundamental-styles old src/ directory)
+1. add class name to customStylesTest.css
 1. add proptypes for new props
 1. wrap with React.forwardRef
 1. add test for forwarding refs
