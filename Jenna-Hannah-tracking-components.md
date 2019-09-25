@@ -15,8 +15,8 @@
 | Dropdown      | x       | x      | x          | x         | x            |
 | Checkbox      | x       | x      | x         |    x       |              |
 |FormRadioGroup |  x      |   x    |  class    |      x    |              |
-| InputGroup    |  x       | x       |   class   |   x        |              |
-|               |         |        |           |           |              |
+| InputGroup    |  x      | x      |   class   |   x       |              |
+| FormFieldset  |  x      | x      |   x       |  x        |  x           |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
