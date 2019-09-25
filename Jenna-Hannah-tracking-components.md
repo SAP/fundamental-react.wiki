@@ -13,8 +13,8 @@
 | ComboboxInput | x       | x      |      x     | x         |        x     |
 | DatePicker    | x       | x      |    class   | x         |              |
 | Dropdown      | x       | x      | x          | x         | x            |
-| Checkbox      |         |        |           |           |              |
-|FormRadioGrou  |         |        |           |           |              |
+| Checkbox      | x       | x      | x         |    x       |              |
+|FormRadioGroup |  x      |   x     |     class      |       x    |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
