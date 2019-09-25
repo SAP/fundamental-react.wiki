@@ -15,7 +15,7 @@
 | Dropdown      | x       | x      | x          | x         | x            |
 | Checkbox      | x       | x      | x         |    x       |              |
 |FormRadioGroup |  x      |   x    |  class    |      x    |              |
-| InputGroup    |         |        |   class   |           |              |
+| InputGroup    |  x       | x       |   class   |   x        |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
@@ -36,9 +36,9 @@
 
 
 Jenna TO DO:
-withStyles - unit tests
-fix build index script
-
+1. withStyles - unit tests
+1. fix build index script
+1. 
 
 Steps for functional components:
 1. remove css import
@@ -63,4 +63,31 @@ Hannah
 1. Icon
 1. Identifier
 1. Image
+
+Jenna
+1. Modal
+1. MultiInput
+1. Pagination
+1. Popover
+1. SearchInput
+1. Shellbar 💀 
+1. SideNav
+1. TabGroup
+1. Tile
+1. Time
+1. TimePicker
+1. Toggle
+1. TreeView
+
+
+Unassigned (open)
 1. InlineHelp
+1. LayoutGrid
+1. Link
+1. ListGroup
+1. LocalizationEditor
+1. Menu
+1. Panel
+1. Table
+1. Tab
+1. Token
