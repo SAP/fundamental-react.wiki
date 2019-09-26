@@ -39,6 +39,7 @@ Jenna TO DO:
 1. withStyles - unit tests
 1. ~fix build index script~
 1. find alternative check for `disableCSS`
+1. docs site
 
 Steps for functional components:
 1. remove css import
