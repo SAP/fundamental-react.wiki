@@ -79,14 +79,15 @@ Steps for functional components:
 1. add test for forwarding refs
 
 Hannah
-1. Link
-1. ListGroup
-1. LocalizationEditor
-
-
-Unassigned (open)
 1. Menu
 1. Panel
 1. Table
 1. Tab
 1. Token
+
+Needs a little bit of love: 
+1. Icons
+  * Right now using styles -> *subject to change if you want to include icons
+1. LocalizationEditor
+  * Styles not entirely matching up 
+  * Needs to disable CSS for children components  
