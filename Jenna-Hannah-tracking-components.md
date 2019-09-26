@@ -88,6 +88,6 @@ Hannah
 Needs a little bit of love: 
 1. Icons
   * Right now using styles -> *subject to change if you want to include icons
-1. LocalizationEditor
+2. LocalizationEditor
   * Styles not entirely matching up 
   * Needs to disable CSS for children components  
