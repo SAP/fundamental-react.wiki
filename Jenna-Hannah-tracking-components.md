@@ -19,8 +19,8 @@
 | FormFieldset  |  x      | x      |   x       |  x        |  x           |
 | FormInput     |  x      | x      |   x       |  x        |  x           |
 | FormItem      |  x      | x      |   x       |  x        |  x           |
-| FormLabel     |         |        |           |           |              |
-|               |         |        |           |           |              |
+| FormLabel     |  x      | x      |   x       |  x        |  x           |
+| FormLegend    |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
