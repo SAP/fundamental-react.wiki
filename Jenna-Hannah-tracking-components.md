@@ -17,6 +17,7 @@
 | FormRadioGroup | x       | x      | class      | x         |              |
 | InputGroup     | x       | x      | class      | x         |              |
 | FormFieldset   | x       | x      | x          | x         | x            |
+| FormGroup      | x       | x      | x          | x         | x            |
 | FormInput      | x       | x      | x          | x         | x            |
 | FormItem       | x       | x      | x          | x         | x            |
 | FormLabel      | x       | x      | x          | x         | x            |
@@ -53,7 +54,19 @@ Jenna TO DO:
 1. ~find alternative check for disableCSS~
 1. docs site
 1. wtf Calendar numbers
-1. audit subcomponents
+1. audit subcomponents: 
+
+* ActionBar
+*  Breadcrumb
+* ListGroup
+*  Menu
+*  Panel
+*  SideNav
+*  Tabs
+*  Tile
+* Time
+* TimePicker
+*  TreeView
 
 Steps for functional components:
 1. remove css import
