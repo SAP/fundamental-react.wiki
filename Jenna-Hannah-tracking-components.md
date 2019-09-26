@@ -1,5 +1,3 @@
-| Component     | disable | custom | forwardRef | storybook | update tests |
-|---------------|---------|--------|------------|-----------|--------------|
 | Component      | disable | custom | forwardRef | storybook | update tests |
 |----------------|---------|--------|------------|-----------|--------------|
 | ActionBar      | x       | x      | x          | x         | x            |
@@ -76,13 +74,6 @@ Hannah
 1. Image
 
 Jenna
-1. Modal
-1. MultiInput
-1. Pagination
-1. Popover
-1. SearchInput
-1. Shellbar 💀 
-1. SideNav
 1. TabGroup
 1. Tile
 1. Time
