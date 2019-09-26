@@ -28,6 +28,7 @@
 | Icon          |  x      | x      |   x       |  x        |  x           |
 | Identifier    |  x      | x      |   x       |  x        |  x           |
 | Image         |  x      | x      |   x       |  x        |  x           |
+| InlineHelp    |  x      | x      |   x       |  x        |  x           |
 | Modal         |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
