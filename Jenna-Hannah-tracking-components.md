@@ -36,6 +36,7 @@
 | LocalizationEditor | x       | x      | x          | x         | x            |
 | Modal          | x       | x      | class      | x         |              |
 | Multiinput     | x       | x      | class      | x         |              |
+| Panel          | x       | x      | x          | x         | x            |
 | Pagination     | x       | x      | class      | x         |              |
 | Popover        | x       | x      | class      | x         |              |
 | SearchInput    | x       | x      | class      | x         |              |
