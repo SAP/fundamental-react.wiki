@@ -62,7 +62,7 @@ Hannah
 1. FormSelect
 1. FormSet
 1. FormTextArea
-1. Icon
+1. Icon (currently using stylesheet instead of useIcons *subject to change)
 1. Identifier
 1. Image
 
