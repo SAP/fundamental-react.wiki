@@ -57,8 +57,6 @@ Jenna TO DO:
 1. wtf Calendar numbers
 1. audit subcomponents: 
 
-
-* ListGroup
 *  Menu
 *  Panel
 *  SideNav
