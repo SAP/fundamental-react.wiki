@@ -54,6 +54,7 @@ Jenna TO DO:
 1. ~fix build index script~
 1. ~find alternative check for disableCSS~
 1. docs site
+    * markdown for code samples not working
 1. wtf Calendar numbers
 1. audit subcomponents: 
 
