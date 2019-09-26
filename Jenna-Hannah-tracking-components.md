@@ -38,7 +38,7 @@
 Jenna TO DO:
 1. ~withStyles - unit tests~
 1. ~fix build index script~
-1. find alternative check for disableCSS
+1. ~find alternative check for disableCSS~
 1. docs site
 1. wtf Calendar numbers
 
