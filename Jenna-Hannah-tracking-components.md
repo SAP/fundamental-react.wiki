@@ -40,7 +40,10 @@
 | SideNav        | x       | x      | class      | x         |              |
 | TabGroup   | x       | x      | class      | x         |              |
 | Tile       | x       | x      | x          | x         | x            |
-|               |         |        |           |           |              |
+| Time       | x       | x      | class      | x         |              |
+| TimePicker | x       | x      | class      | x         |              |
+| Toggle     | x       | x      | class      | x         |              |
+| TreeView   | x       | x      | class      | x         |              |
 
 
 
