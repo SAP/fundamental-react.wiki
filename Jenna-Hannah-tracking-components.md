@@ -17,8 +17,8 @@
 |FormRadioGroup |  x      |   x    |  class    |      x    |              |
 | InputGroup    |  x      | x      |   class   |   x       |              |
 | FormFieldset  |  x      | x      |   x       |  x        |  x           |
-| FormInput     |         |        |           |           |              |
-|               |         |        |           |           |              |
+| FormInput     |  x      | x      |   x       |  x        |  x           |
+| FormItem      |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
