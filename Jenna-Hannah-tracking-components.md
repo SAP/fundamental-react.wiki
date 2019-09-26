@@ -33,6 +33,7 @@
 | LayoutGrid     | x       | x      | x          | x         | x            |
 | Link           | x       | x      | x          | x         | x            |
 | ListGroup      | x       | x      | x          | x         | x            |
+| LocalizationEditor | x       | x      | x          | x         | x            |
 | Modal          | x       | x      | class      | x         |              |
 | Multiinput     | x       | x      | class      | x         |              |
 | Pagination     | x       | x      | class      | x         |              |
