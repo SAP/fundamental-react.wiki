@@ -24,10 +24,10 @@
 | FormMessage   |  x      | x      |   x       |  x        |  x           |
 | FormSelect    |  x      | x      |   x       |  x        |  x           |
 | FormSet       |  x      | x      |   x       |  x        |  x           |
-| FormTextArea  |         |        |           |           |              |
-| Icon          |         |        |           |           |              |
-| Identifier    |         |        |           |           |              |
-| Image         |         |        |           |           |              |
+| FormTextArea  |  x      | x      |   x       |  x        |  x           |
+| Icon          |  x      | x      |   x       |  x        |  x           |
+| Identifier    |  x      | x      |   x       |  x        |  x           |
+| Image         |  x      | x      |   x       |  x        |  x           |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
