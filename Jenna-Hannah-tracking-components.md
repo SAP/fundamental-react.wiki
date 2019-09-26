@@ -36,8 +36,8 @@
 | SearchInput    | x       | x      | class      | x         |              |
 | Shellbar       | x       | x      | class      | x         |              |
 | SideNav        | x       | x      | class      | x         |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
+| TabGroup   | x       | x      | class      | x         |              |
+| Tile       | x       | x      | x          | x         | x            |
 |               |         |        |           |           |              |
 
 
@@ -74,8 +74,6 @@ Hannah
 1. Image
 
 Jenna
-1. TabGroup
-1. Tile
 1. Time
 1. TimePicker
 1. Toggle
