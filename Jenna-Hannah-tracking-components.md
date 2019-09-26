@@ -40,6 +40,7 @@ Jenna TO DO:
 1. ~fix build index script~
 1. find alternative check for disableCSS
 1. docs site
+1. wtf Calendar numbers
 
 Steps for functional components:
 1. remove css import
