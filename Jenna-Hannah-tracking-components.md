@@ -70,12 +70,6 @@ Hannah
 1. ListGroup
 1. LocalizationEditor
 
-Jenna
-1. Time
-1. TimePicker
-1. Toggle
-1. TreeView
-
 
 Unassigned (open)
 1. Menu
