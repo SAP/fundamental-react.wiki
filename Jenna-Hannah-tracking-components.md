@@ -73,9 +73,6 @@ Jenna
 
 
 Unassigned (open)
-1. Link
-1. ListGroup
-1. LocalizationEditor
 1. Menu
 1. Panel
 1. Table
