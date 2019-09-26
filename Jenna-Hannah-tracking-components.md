@@ -18,8 +18,8 @@
 | InputGroup    |  x      | x      |   class   |   x       |              |
 | FormFieldset  |  x      | x      |   x       |  x        |  x           |
 | FormInput     |  x      | x      |   x       |  x        |  x           |
-| FormItem      |         |        |           |           |              |
-|               |         |        |           |           |              |
+| FormItem      |  x      | x      |   x       |  x        |  x           |
+| FormLabel     |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
