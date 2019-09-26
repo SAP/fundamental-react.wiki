@@ -1,35 +1,43 @@
 | Component     | disable | custom | forwardRef | storybook | update tests |
 |---------------|---------|--------|------------|-----------|--------------|
-| ActionBar     | x       | x      |  x         | x         |       x      |
-| Alert         | x       | x      |    class   | x         |              |
-| Badge         | x       | x      |    x       | x         |       x      |
-| Counter       | x       | x      |    x       | x         |       x      |
-| Label         | x       | x      |    x       | x         |       x      |
-| Status        | x       | x      |    x       | x         |       x      |
-| Breadcrumb    | x       | x      |    x       | x         |       x      |
-| Button        | x       | x      |x           | x         | x            |
-| ButtonGroup   | x       | x      |     x       | x        |     x        |
-| Calendar      | x       | x      |    class   | x         |              |
-| ComboboxInput | x       | x      |      x     | x         |        x     |
-| DatePicker    | x       | x      |    class   | x         |              |
-| Dropdown      | x       | x      | x          | x         | x            |
-| Checkbox      | x       | x      | x         |    x       |              |
-|FormRadioGroup |  x      |   x    |  class    |      x    |              |
-| InputGroup    |  x      | x      |   class   |   x       |              |
-| FormFieldset  |  x      | x      |   x       |  x        |  x           |
-| FormInput     |  x      | x      |   x       |  x        |  x           |
-| FormItem      |  x      | x      |   x       |  x        |  x           |
-| FormLabel     |  x      | x      |   x       |  x        |  x           |
-| FormLegend    |  x      | x      |   x       |  x        |  x           |
-| FormMessage   |  x      | x      |   x       |  x        |  x           |
-| FormSelect    |  x      | x      |   x       |  x        |  x           |
-| FormSet       |  x      | x      |   x       |  x        |  x           |
-| FormTextArea  |  x      | x      |   x       |  x        |  x           |
-| Icon          |  x      | x      |   x       |  x        |  x           |
-| Identifier    |  x      | x      |   x       |  x        |  x           |
-| Image         |  x      | x      |   x       |  x        |  x           |
-| InlineHelp    |  x      | x      |   x       |  x        |  x           |
-| Modal         |         |        |           |           |              |
+| Component      | disable | custom | forwardRef | storybook | update tests |
+|----------------|---------|--------|------------|-----------|--------------|
+| ActionBar      | x       | x      | x          | x         | x            |
+| Alert          | x       | x      | class      | x         |              |
+| Badge          | x       | x      | x          | x         | x            |
+| Counter        | x       | x      | x          | x         | x            |
+| Label          | x       | x      | x          | x         | x            |
+| Status         | x       | x      | x          | x         | x            |
+| Breadcrumb     | x       | x      | x          | x         | x            |
+| Button         | x       | x      | x          | x         | x            |
+| ButtonGroup    | x       | x      | x          | x         | x            |
+| Calendar       | x       | x      | class      | x         |              |
+| ComboboxInput  | x       | x      | x          | x         | x            |
+| DatePicker     | x       | x      | class      | x         |              |
+| Dropdown       | x       | x      | x          | x         | x            |
+| Checkbox       | x       | x      | x          | x         |              |
+| FormRadioGroup | x       | x      | class      | x         |              |
+| InputGroup     | x       | x      | class      | x         |              |
+| FormFieldset   | x       | x      | x          | x         | x            |
+| FormInput      | x       | x      | x          | x         | x            |
+| FormItem       | x       | x      | x          | x         | x            |
+| FormLabel      | x       | x      | x          | x         | x            |
+| FormLegend     | x       | x      | x          | x         | x            |
+| FormMessage    | x       | x      | x          | x         | x            |
+| FormSelect     | x       | x      | x          | x         | x            |
+| FormSet        | x       | x      | x          | x         | x            |
+| FormTextArea   | x       | x      | x          | x         | x            |
+| Icon           | x       | x      | x          | x         | x            |
+| Identifier     | x       | x      | x          | x         | x            |
+| Image          | x       | x      | x          | x         | x            |
+| InlineHelp     | x       | x      | x          | x         | x            |
+| Modal          | x       | x      | class      | x         |              |
+| Multiinput     | x       | x      | class      | x         |              |
+| Pagination     | x       | x      | class      | x         |              |
+| Popover        | x       | x      | class      | x         |              |
+| SearchInput    | x       | x      | class      | x         |              |
+| Shellbar       | x       | x      | class      | x         |              |
+| SideNav        | x       | x      | class      | x         |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
