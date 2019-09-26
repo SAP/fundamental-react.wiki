@@ -23,7 +23,7 @@
 | FormLegend    |  x      | x      |   x       |  x        |  x           |
 | FormMessage   |  x      | x      |   x       |  x        |  x           |
 | FormSelect    |  x      | x      |   x       |  x        |  x           |
-| FormSet       |         |        |           |           |              |
+| FormSet       |  x      | x      |   x       |  x        |  x           |
 | FormTextArea  |         |        |           |           |              |
 | Icon          |         |        |           |           |              |
 | Identifier    |         |        |           |           |              |
