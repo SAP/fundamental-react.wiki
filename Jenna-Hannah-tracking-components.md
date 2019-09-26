@@ -20,14 +20,14 @@
 | FormInput     |  x      | x      |   x       |  x        |  x           |
 | FormItem      |  x      | x      |   x       |  x        |  x           |
 | FormLabel     |  x      | x      |   x       |  x        |  x           |
-| FormLegend    |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
-|               |         |        |           |           |              |
+| FormLegend    |  x      | x      |   x       |  x        |  x           |
+| FormMessage   |  x      | x      |   x       |  x        |  x           |
+| FormSelect    |  x      | x      |   x       |  x        |  x           |
+| FormSet       |         |        |           |           |              |
+| FormTextArea  |         |        |           |           |              |
+| Icon          |         |        |           |           |              |
+| Identifier    |         |        |           |           |              |
+| Image         |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
 |               |         |        |           |           |              |
@@ -37,9 +37,8 @@
 
 Jenna TO DO:
 1. withStyles - unit tests
-1. ~fix build index script~
-1. find alternative check for `disableCSS`
-1. docs site
+1. fix build index script
+1. 
 
 Steps for functional components:
 1. remove css import
