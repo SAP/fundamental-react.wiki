@@ -29,6 +29,7 @@
 | Identifier     | x       | x      | x          | x         | x            |
 | Image          | x       | x      | x          | x         | x            |
 | InlineHelp     | x       | x      | x          | x         | x            |
+| LayoutGrid     | x       | x      | x          | x         | x            |
 | Modal          | x       | x      | class      | x         |              |
 | Multiinput     | x       | x      | class      | x         |              |
 | Pagination     | x       | x      | class      | x         |              |
@@ -60,18 +61,9 @@ Steps for functional components:
 1. add test for forwarding refs
 
 Hannah
-1. FormFielset
-1. FormInput
-1. FormItem
-1. FormLabel
-1. FormLegend
-1. FormMessage
-1. FormSelect
-1. FormSet
-1. FormTextArea
-1. Icon (currently using stylesheet instead of useIcons *subject to change)
-1. Identifier
-1. Image
+1. Link
+1. ListGroup
+1. LocalizationEditor
 
 Jenna
 1. Time
@@ -81,8 +73,6 @@ Jenna
 
 
 Unassigned (open)
-1. InlineHelp
-1. LayoutGrid
 1. Link
 1. ListGroup
 1. LocalizationEditor
