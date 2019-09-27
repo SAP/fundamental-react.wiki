@@ -26,14 +26,14 @@
 | FormSelect     | x       | x      | x          | x         | x            |
 | FormSet        | x       | x      | x          | x         | x            |
 | FormTextArea   | x       | x      | x          | x         | x            |
-| Icon           | x       | x      | x          | x         | x            |
+| *Icon          | x       | x      | x          | x         | x            |
 | Identifier     | x       | x      | x          | x         | x            |
 | Image          | x       | x      | x          | x         | x            |
 | InlineHelp     | x       | x      | x          | x         | x            |
 | LayoutGrid     | x       | x      | x          | x         | x            |
 | Link           | x       | x      | x          | x         | x            |
 | ListGroup      | x       | x      | x          | x         | x            |
-| LocalizationEditor | x       | x      | x          | x         | x            |
+| *LocalizationEditor | x       | x      | x          | x         | x            |
 | Modal          | x       | x      | class      | x         |              |
 | Multiinput     | x       | x      | class      | x         |              |
 | Panel          | x       | x      | x          | x         | x            |
@@ -42,6 +42,7 @@
 | SearchInput    | x       | x      | class      | x         |              |
 | Shellbar       | x       | x      | class      | x         |              |
 | SideNav        | x       | x      | class      | x         |              |
+| *Tab       | x       | x      | x          | x         | x            |
 | TabGroup   | x       | x      | class      | x         |              |
 | Tile       | x       | x      | x          | x         | x            |
 | Time       | x       | x      | class      | x         |              |
