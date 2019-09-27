@@ -87,12 +87,14 @@ Hannah
 1. Tab
 1. Token
 
-Needs a little bit of love: 
-1. Icons
+**Needs a little bit of love: **
+Icons
   * Right now using styles -> *subject to change if you want to include icons
-2. LocalizationEditor
+LocalizationEditor
   * Styles not entirely matching up 
   * Needs to disable CSS for children components  
-3. Tab 
-  - receiving an onClick error 
-  - one test is including wrapper.state so throwing an error
+Tab 
+  * receiving an onClick error 
+  * one test is including wrapper.state so throwing an error
+  * storybook example is off 
+
