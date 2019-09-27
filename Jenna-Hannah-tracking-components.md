@@ -88,12 +88,12 @@ Hannah
 
 
 ** Needs a little bit of love: **
-1.Icons
+1. Icons
   * Right now using styles -> *subject to change if you want to include icons
-2.LocalizationEditor
+2. LocalizationEditor
   * Styles not entirely matching up 
   * Needs to disable CSS for children components  
-3.Tab 
+3. Tab 
   * receiving an onClick error 
   * one test is including wrapper.state so throwing an error
   * storybook example is off 
