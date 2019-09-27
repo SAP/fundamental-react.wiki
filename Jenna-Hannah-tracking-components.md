@@ -35,6 +35,7 @@
 | ListGroup      | x       | x      | x          | x         | x            |
 | *LocalizationEditor | x       | x      | x          | x         | x            |
 | Modal          | x       | x      | class      | x         |              |
+| *Menu          | x       | x      | x          | x         | x            |
 | Multiinput     | x       | x      | class      | x         |              |
 | Panel          | x       | x      | x          | x         | x            |
 | Pagination     | x       | x      | class      | x         |              |
@@ -83,11 +84,6 @@ Steps for functional components:
 1. wrap with React.forwardRef
 1. add test for forwarding refs
 
-Hannah
-1. Menu
-1. Table
-
-
 ** Needs a little bit of love: **
 1. Icons
   * Right now using styles -> *subject to change if you want to include icons
@@ -98,4 +94,6 @@ Hannah
   * receiving an onClick error 
   * one test is including wrapper.state so throwing an error
   * storybook example is off 
+4. Menu 
+  * Styles not coming out correctly in storybook because of subcomponents
 
