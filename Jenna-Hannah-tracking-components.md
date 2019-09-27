@@ -93,3 +93,6 @@ Needs a little bit of love:
 2. LocalizationEditor
   * Styles not entirely matching up 
   * Needs to disable CSS for children components  
+3. Tab 
+  - receiving an onClick error 
+  - one test is including wrapper.state so throwing an error
