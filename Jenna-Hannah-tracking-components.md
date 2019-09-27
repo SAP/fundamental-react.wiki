@@ -44,6 +44,7 @@
 | SideNav        | x       | x      | class      | x         |              |
 | *Tab       | x       | x      | x          | x         | x            |
 | TabGroup   | x       | x      | class      | x         |              |
+| Table      | x       | x      | x          | x         | x            |
 | Tile       | x       | x      | x          | x         | x            |
 | Time       | x       | x      | class      | x         |              |
 | TimePicker | x       | x      | class      | x         |              |
