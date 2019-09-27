@@ -47,6 +47,7 @@
 | Time       | x       | x      | class      | x         |              |
 | TimePicker | x       | x      | class      | x         |              |
 | Toggle     | x       | x      | class      | x         |              |
+| Token      | x       | x      | x          | x         | x            |
 | TreeView   | x       | x      | class      | x         |              |
 
 
