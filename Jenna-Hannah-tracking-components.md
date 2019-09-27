@@ -87,13 +87,13 @@ Hannah
 1. Table
 
 
-**Needs a little bit of love: **
-Icons
+** Needs a little bit of love: **
+1.Icons
   * Right now using styles -> *subject to change if you want to include icons
-LocalizationEditor
+2.LocalizationEditor
   * Styles not entirely matching up 
   * Needs to disable CSS for children components  
-Tab 
+3.Tab 
   * receiving an onClick error 
   * one test is including wrapper.state so throwing an error
   * storybook example is off 
