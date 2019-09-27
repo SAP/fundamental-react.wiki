@@ -83,10 +83,8 @@ Steps for functional components:
 
 Hannah
 1. Menu
-1. Panel
 1. Table
-1. Tab
-1. Token
+
 
 **Needs a little bit of love: **
 Icons
