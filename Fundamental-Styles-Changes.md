@@ -20,7 +20,7 @@ You may need to consult the commits in [`fundamental-styles`](https://github.com
 
 ### 0.3.0-rc.9
 
-Added notification component (`fd-notification`)
+- Added notification component (`fd-notification`)
 - [ ] Create story to create this
 
 ### 0.3.0-rc.10
@@ -29,11 +29,11 @@ Added notification component (`fd-notification`)
 
 ### 0.3.0-rc.11
 
-Dependabot
+- Dependabot
 
 ### 0.3.0-rc.12
 
-Dependabot
+- Dependabot
 
 ### 0.3.0-rc.13
 
@@ -41,11 +41,11 @@ Dependabot
 
 ### 0.3.0-rc.14
 
-Dependabot
+- Dependabot
 
 ### 0.3.0-rc.15
 
-Dependabot
+- Dependabot
 
 ### 0.3.0-rc.16
 
@@ -53,15 +53,15 @@ Dependabot
 
 ### 0.3.0
 
-Release
+- Release
 
 ### 0.3.1-rc.0
 
-Theming dep version
+- Theming dep version
 
 ### 0.3.1-rc.1
 
-Dependabot
+- Dependabot
 
 ### 0.3.1-rc.2
 
@@ -104,11 +104,11 @@ Dependabot
 
 ### 0.4.0-rc.4
 
-Dependabot
+- Dependabot
 
 ### 0.4.0-rc.5
 
-Added `fd-busy-indicator`
+- Added `fd-busy-indicator`
 
 ### 0.4.0-rc.6
 
@@ -140,11 +140,11 @@ Added `fd-busy-indicator`
 
 ### 0.4.0-rc.13
 
-Dependabot
+- Dependabot
 
 ### 0.4.0-rc.14
 
-Theming dep version
+- Theming dep version
 
 ### 0.4.0-rc.15
 
@@ -152,24 +152,24 @@ Theming dep version
 
 ### 0.4.0-rc.16
 
-Fixed docs example with three levels on side nav
+- Fixed docs example with three levels on side nav
 
 ### 0.4.0-rc.17
 
-Dependabot
+- Dependabot
 
 ### 0.4.0-rc.18
 
-Docs
+- Docs
 
 ### 0.4.0-rc.19
 
-Dependabot
+- Dependabot
 - [ ] Fixed breadcrumb spacing
 
 ### 0.4.0-rc.20
 
-Docs
+- Docs
 
 ### 0.4.0-rc.21
 
@@ -187,7 +187,7 @@ Docs
 
 ### 0.4.0-rc.24
 
-Fixed testing on CI server
+- Fixed testing on CI server
 
 ### 0.4.0-rc.25
 
@@ -196,7 +196,7 @@ Fixed testing on CI server
 
 ### 0.4.0-rc.26
 
-Docs
+- Docs
 
 ### 0.4.0-rc.27
 
