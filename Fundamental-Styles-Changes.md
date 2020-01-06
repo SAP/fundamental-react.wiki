@@ -19,11 +19,11 @@ The `fundamental-react` library needs a number of changes implemented in order t
 ### 0.3.0-rc.9
 
 Added notification component (`fd-notification`)
-- [ ] Create story to create this
+[ ] Create story to create this
 
 ### 0.3.0-rc.10
 
-- [ ] Menu hover and movement of `fd-menu__addon-before`
+[ ] Menu hover and movement of `fd-menu__addon-before`
 
 ### 0.3.0-rc.11
 
