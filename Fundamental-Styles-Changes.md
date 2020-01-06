@@ -14,12 +14,12 @@ The `fundamental-react` library needs a number of changes implemented in order t
 
 ### 0.3.0-rc.8
 
-- [x] Alert refactored to use css vars
+- [ ] Alert refactored to use css vars
 
 ### 0.3.0-rc.9
 
 Added notification component (`fd-notification`)
-- [x] Create story to create this
+- [ ] Create story to create this
 
 ### 0.3.0-rc.10
 
