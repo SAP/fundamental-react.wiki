@@ -1,6 +1,6 @@
 The `fundamental-react` library needs a number of changes implemented in order to bump its dependency version for `fundamental-styles`.  Below is a list of the changes in each version of `fundamental-styles` that `fundamental-react` has not yet consumed.
 
-NOTE: Some of the changes do not require a change in `fundamental-react`.
+You may need to consult the commits in [`fundamental-styles`](https://github.com/SAP/fundamental-styles) or read the [Breaking Changes](https://github.com/SAP/fundamental-styles/wiki/Breaking-Changes) page for more information on _what_ changed.
 
 ### 0.3.0-rc.5
 
