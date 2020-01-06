@@ -1,5 +1,7 @@
 The `fundamental-react` library needs a number of changes implemented in order to bump its dependency version for `fundamental-styles`.  Below is a list of the changes in each version of `fundamental-styles` that `fundamental-react` has not yet consumed.
 
+NOTE: Some of the changes do not require a change in `fundamental-react`.
+
 ### 0.3.0-rc.5
 
 - Dependabot
