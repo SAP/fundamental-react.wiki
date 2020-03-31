@@ -30,7 +30,7 @@
     ```
 
 ## Testing
-See [Testing wiki page](https://github.com/SAP/fundamental-react/wiki/Unit-Testing) for more details on adding to these tests.
+See [Testing wiki page](https://github.com/SAP/fundamental-react/wiki/Testing) for more details on adding to these tests.
 
 1. Unit tests
      ```
