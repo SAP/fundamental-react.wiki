@@ -1,10 +1,6 @@
 ## Unit Tests
 To help improve the stability of the Fundamental React components, unit testing and code coverage reports are created using [Jest](https://jestjs.io/) and [Enzyme](https://github.com/airbnb/enzyme)
 
-- [Set-up](#set-up)
-- [Running Tests and Code Coverage](#running-tests-and-code-coverage)
-- [Creating a unit test](#creating-a-unit-test)
-
 ### Set-up
 
 To ensure that you have the proper npm modules installed for unit testing, from the terminal window:
