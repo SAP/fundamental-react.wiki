@@ -47,11 +47,14 @@ See [Testing wiki page](https://github.com/SAP/fundamental-react/wiki/Testing) f
     npm run test:visual
     ```
     > Note: If your change have affected visual regression images or if you have added new stories, run `npm run test:visual:update`
+
 ## Linting
 
+Linting is achieved using [ESLint](https://eslint.org/) and [StyleLint](https://stylelint.io/). 
 ```
 npm run lint
 ```
+This command can be run manually at any time and will be run as part of a pre-commit hook.
 
 ## Pull Requests
 
