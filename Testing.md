@@ -52,8 +52,13 @@ Ex: `import {Popover} from '../Popover/Popover'; import {Time} from '../Time/Tim
 
 Fundamental-react's visual regression tests are powered by storybook, puppeteer and storyshots.
 
+#### `npm run test:visual`
+Launches the visual regression test runner. 
+
 For each change to the component that can be displayed in a visual way, a new storybook story should be created and added to the component's `__stories__/Component.stories.js` file.
 
-To run storybook, `npm run storybook`.
+#### `npm run storybook`
+Launches storybook playground. 
 
-Once your changes have been added, run `npm run test:visual:update` to add the changes to the `visual-regression-testing/__image_snapshots__` folder.
+#### `npm run test:visual:update`
+Once your changes have been added, run this command to add the changes to the `visual-regression-testing/__image_snapshots__` folder.
