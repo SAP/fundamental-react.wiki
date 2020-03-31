@@ -1,6 +1,6 @@
 ## Getting Started
 
-1. Fork and clone the repository
+1. Fork the repository
 
 1. Clone the forked repository to your local machine
    ```
