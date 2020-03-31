@@ -15,21 +15,37 @@
    npm install
    ```
 
-1. Run in development mode
+1. To run documentation website:
    ```
    npm start
    ```
 
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+    Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
+      > Note: If you would like to run the documentation site in development mode (with linting turned off), use `npm run docs:dev`.
+
+1. To run storybook:
+    ```
+    npm run storybook
+    ```
 
 ## Testing
 
-```
-npm run test
-npm run test:coverage
-```
+1. Unit tests
+     ```
+     npm run test
+     ```
+   > Note: If your changes have affected any snapshots, run `npm run test -- -u`
+1. coverage
+    ```
+    npm run test:coverage
+    ```
 
+1. visual regression testing (based off storybook stories)
+    ```
+    npm run test:visual
+    ```
+    > Note: If your change have affected visual regression images or if you have added new stories, run `npm run test:visual:update`
 ## Linting
 
 ```
@@ -39,7 +55,7 @@ npm run lint
 ## Pull Requests
 
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
-
+### 0.x.x
 - `fix:` bug fixes in the distribution package code
   - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will show up in the **Bug Fixes** section in the release notes
