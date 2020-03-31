@@ -1,8 +1,10 @@
 ## Getting Started
 
-1. Clone this repository to your local machine
+1. Fork and clone the repository
+
+1. Clone the forked repository to your local machine
    ```
-   git clone https://github.com/SAP/fundamental-react.git
+   git clone https://github.com/{your_username}/fundamental-react.git
    ```
 
 1. Navigate to the directory
