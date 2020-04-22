@@ -1,3 +1,27 @@
+## 0.9.0
+### Checkbox, FormRadioItem, FormSelect, FormTextArea [#968](https://github.com/SAP/fundamental-react/pull/968)
+* `state` prop updated to latest: `[error, warning, success, information]`
+
+### TextArea [#968](https://github.com/SAP/fundamental-react/pull/968)
+* removed `children` prop, use `value` instead 
+
+### Menu [#961](https://github.com/SAP/fundamental-react/pull/961)
+* removed `addonBefore` prop
+
+### ComboBox [#958](https://github.com/SAP/fundamental-react/pull/958)
+* no longer takes a list prop, instead, it takes an options array of shape `{key, text}`
+
+### Select [#958](https://github.com/SAP/fundamental-react/pull/958)
+* no longer takes children, instead, it takes an options array of shape `{key, text}`
+
+### Checkbox [#954](https://github.com/SAP/fundamental-react/pull/954)
+* `labelClasses` -> `labelClassName`
+
+### DatePicker [#934](https://github.com/SAP/fundamental-react/pull/934)
+* remove `validDateLookup` module from distribution package
+
+### FormSet: removed [#932](https://github.com/SAP/fundamental-react/pull/932)
+
 ## 0.8.0
 
 ### remove fonts from package, update ActionBar, Button and InfoLabel [#908](https://github.com/SAP/fundamental-react/pull/908)
