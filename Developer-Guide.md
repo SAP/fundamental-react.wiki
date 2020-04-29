@@ -62,11 +62,12 @@ This command can be run manually at any time and will be run as part of a pre-co
 
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 ### 0.x.x
+- `BREAKING CHANGE:`: 
 - `fix:` bug fixes in the distribution package code
   - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will show up in the **Bug Fixes** section in the release notes
 - `feat:` new features in the distribution package code
-  - will increment the **MINOR** version number (`[MAJOR].[MINOR].[PATCH]`)
+  - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will show up in the **Features** section in the release notes
 - `docs:` any changes to the documentation pages/content (fixes or features)
   - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
