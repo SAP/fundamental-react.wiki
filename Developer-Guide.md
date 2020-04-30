@@ -62,9 +62,6 @@ This command can be run manually at any time and will be run as part of a pre-co
 
 When authoring a change, create a pull request with the title beginning with one of the prefixes listed below:
 ### 0.x.x
-- `BREAKING CHANGE:`: any change that meets the breaking criteria outlined in the `README`
-  - will increment the **MINOR** version number (`[MAJOR].[MINOR].[PATCH]`)
-  - will show up in the **Breaking Changes** section in the release notes
 - `feat:` new features in the distribution package code
   - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will show up in the **Features** section in the release notes
@@ -77,6 +74,15 @@ When authoring a change, create a pull request with the title beginning with one
 - `chore:` infrastructure/internal changes that don’t affect the distribution package code or the documentation pages/content
   - will increment the **PATCH** version number (`[MAJOR].[MINOR].[PATCH]`)
   - will _NOT_ show up in the release notes
+
+
+**`BREAKING CHANGE:`**
+ any change that meets the breaking criteria outlined in the `README`
+  - will increment the **MINOR** version number (`[MAJOR].[MINOR].[PATCH]`)
+  - will show up in the **Breaking Changes** section in the release notes
+Use one of the standard pr titles, but in the description include: 
+   `BREAKING CHANGE: whatever the breaking change is`
+
 
 
 When merging a pull request, make sure the title of the merge commit starts with one of those prefixes.  This is used by [`standard-version`](https://github.com/conventional-changelog/standard-version) to increment the package version and update the `CHANGELOG.md` file and is also used to generate release notes when publishing releases.
