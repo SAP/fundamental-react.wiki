@@ -24,3 +24,6 @@ Component.propTypes = {
     prop: PropTypes.string
 };
 ```
+
+
+Creating a new component checklist
