@@ -5,7 +5,7 @@ Steps for creating a new component: "Component"
     - component logic should be here
     - import appropriate styles from [`fundamental-styles`](https://github.com/sap/fundamental-styles)- no styles should be created inside of fundamental-react
     - add [JSDoc](https://jsdoc.app/) comment at the top the file describing the component (this will appear on the documentation website)
-    - add [JSDoc](https://jsdoc.app/) comments for each `propType`. These will be automatically included 
+    - add [JSDoc](https://jsdoc.app/) comments for each `propType` (these will appear on the documentation website)
 1. In `src/Component` create `Component.test.js` file
     - add unit tests using Jest and Enzyme
     - See [Testing Guide](https://github.com/SAP/fundamental-react/wiki/Testing)for more information
