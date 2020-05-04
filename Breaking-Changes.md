@@ -1,3 +1,6 @@
+## **ATTENTION**
+After the upgrade to `standard-version@7` on 4/29/20, this page will no longer be maintained. Breaking changes will be marked appropriately in the `CHANGELOG`
+
 ## 0.9.0
 ### Checkbox, FormRadioItem, FormSelect, FormTextArea [#968](https://github.com/SAP/fundamental-react/pull/968)
 * `state` prop updated to latest: `[error, warning, success, information]`
