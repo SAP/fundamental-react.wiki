@@ -57,8 +57,20 @@ Launches the visual regression test runner.
 
 For each change to the component that can be displayed in a visual way, a new storybook story should be created and added to the component's `__stories__/Component.stories.js` file.
 
-#### `npm run storybook`
-Launches storybook playground. 
 
 #### `npm run test:visual:update`
 Once your changes have been added, run this command to add the changes to the `visual-regression-testing/__image_snapshots__` folder.
+
+## Snapshot Tests
+
+Fundamental-react's snapshot tests are powered by storybook, puppeteer and storyshots.
+
+#### `npm run test:snapshot`
+Launches the visual regression test runner. 
+
+For each change to the component that can be displayed in a visual way, a new storybook story should be created and added to the component's `__stories__/Component.stories.js` file.
+
+
+#### `npm run test:snapshot:update`
+Once your changes have been added, run this command to add the changes to the `__stories__/__snapshots__` folder.
+
