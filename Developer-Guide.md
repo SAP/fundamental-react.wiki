@@ -17,18 +17,9 @@
    npm install
    ```
 
-1. To run documentation website:
-   ```
-   npm start
-   ```
-
-    Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-
-      > Note: If you would like to run the documentation site in development mode (with linting turned off), use `npm run docs:dev`.
-
 1. To run storybook:
     ```
-    npm run storybook
+    npm start
     ```
 
 ## Testing
@@ -48,7 +39,13 @@ See [Testing wiki page](https://github.com/SAP/fundamental-react/wiki/Testing) f
     ```
     npm run test:visual
     ```
-    > Note: If your change have affected visual regression images or if you have added new stories, run `npm run test:visual:update`
+    > Note: If your changes have affected visual regression images or if you have added new stories, run `npm run test:visual:update`
+
+1. snapshot testing (based off storybook stories)
+    ```
+    npm run test:snapshot
+    ```
+    > Note: If you have made changes to any or if you have added new stories, run `npm run test:snapshot:update`
 
 ## Linting
 
