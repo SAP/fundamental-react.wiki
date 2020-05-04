@@ -16,15 +16,11 @@ Launches the test runner in the interactive watch mode.
 
 #### `npm test -- --coverage`
 
-Launches the test runner and display code coverage report. The code coverage report will only be applied to the Components main .js file. Coverage reports will not be created for .Component.js files.
+Launches the test runner and display code coverage report. The code coverage report will only be applied to the Components main .js file.
 
 #### `npm test -- --coverage --watch`
 
 Launches the test runner and display code coverage report as well starts interactive watch mode.
-
-#### `npm test -- -u` 
-
-Updates any snapshots you have edited.
 
 ### Creating a Unit Test
 
