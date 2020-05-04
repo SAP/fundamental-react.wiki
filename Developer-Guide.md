@@ -57,7 +57,7 @@ This command can be run manually at any time and will be run as part of a pre-co
 
 ## Documentation
 
-Documentation is created dynamically using [`@storybook/addon-docs`](https://github.com/storybookjs/storybook/tree/master/addons/docs).
+Documentation is created using [`@storybook/addon-docs`](https://github.com/storybookjs/storybook/tree/master/addons/docs).
 
 See [Documentation wiki page](https://github.com/SAP/fundamental-react/wiki/Documentation) for more details on adding to the documentation.
 
