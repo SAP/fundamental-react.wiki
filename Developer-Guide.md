@@ -35,17 +35,11 @@ See [Testing wiki page](https://github.com/SAP/fundamental-react/wiki/Testing) f
     npm run test:coverage
     ```
 
-1. visual regression testing (based off storybook stories)
+1. visual regression testing and jest snapshot testing (based off storybook stories)
     ```
-    npm run test:visual
+    npm run test:storybook
     ```
-    > Note: If your changes have affected visual regression images or if you have added new stories, run `npm run test:visual:update`
-
-1. snapshot testing (based off storybook stories)
-    ```
-    npm run test:snapshot
-    ```
-    > Note: If you have made changes to any or if you have added new stories, run `npm run test:snapshot:update`
+    > Note: If your changes have affected visual regression images or if you have added new stories, run `npm run test:storybook:update`
 
 ## Linting
 
