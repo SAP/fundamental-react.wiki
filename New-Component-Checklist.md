@@ -16,7 +16,5 @@ Steps for creating a new component: "Component"
    -  If this command fails, run `npm run lint:fix`, fix other errors manually.
 1. Run `npm run size`
     - If this command fails, edit the `.size-limit` file at the root of the repository
-1. Run `npm run test:visual:update`
-    - This command will take screenshots of your new stories and add them to `visual-regression-testing/__image_snapshots__/`
-1. Run `npm run test:snapshot:update`
-    - This command will take jest snapshots of your new stories and add them to `src/Component/__stories__/__snapshots__/`
+1. Run `npm run test:storybook:update`
+    - This command will take screenshots of your new stories and add them to `visual-regression-testing/__image_snapshots__/` and will take jest snapshots of your new stories and add them to `src/Component/__stories__/__snapshots__/`
